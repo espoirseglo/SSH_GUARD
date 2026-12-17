@@ -1,12 +1,6 @@
 <?php
 declare(strict_types=1);
 
-/**
- * Import A → B : relit le fichier auth.log et alimente les tables MySQL
- * logs_ssh et attaques_detectees du tableau de bord (règles de regles_score.txt).
- * Aucune commande de pare-feu n'est exécutée.
- */
-
 const IMPORT_MONTHS = [
     'Jan' => 1, 'Feb' => 2, 'Mar' => 3, 'Apr' => 4, 'May' => 5, 'Jun' => 6,
     'Jul' => 7, 'Aug' => 8, 'Sep' => 9, 'Oct' => 10, 'Nov' => 11, 'Dec' => 12,
@@ -145,8 +139,7 @@ function importReadWhitelist(string $path): array
 }
 
 /**
- * Synchronise le journal et le fichier whitelist.txt dans MySQL.
- * Ne réécrit rien si le journal n'a pas changé (empreinte mtime + taille).
+ * Synchronisation du journal d'authentification vers la base de données.
  * @return array{skipped: bool, events: int, ips: int, ignored: int}
  */
 function syncAuthLog(PDO $pdo, string $logPath, string $whitelistPath, int $threshold = 5, int $windowMinutes = 5): array
@@ -277,4 +270,13 @@ function syncAuthLog(PDO $pdo, string $logPath, string $whitelistPath, int $thre
     ]));
 
     return ['skipped' => false, 'events' => count($events), 'ips' => count($detections), 'ignored' => $parsed['ignored']];
+}
+
+/** Synchronise le journal configuré, avec possibilité de fournir un chemin explicite depuis la CLI. */
+function syncConfiguredAuthLog(PDO $pdo, ?string $logPathOverride = null): array
+{
+    $logPath = $logPathOverride ?? (getenv('AUTH_LOG') ?: dirname(__DIR__, 2) . '/a/examples/auth_test.log');
+    $whitelistPath = getenv('WHITELIST_FILE') ?: dirname(__DIR__, 2) . '/a/examples/whitelist.txt';
+
+    return syncAuthLog($pdo, $logPath, $whitelistPath, 5, 5);
 }

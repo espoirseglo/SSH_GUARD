@@ -5,11 +5,9 @@ require __DIR__ . '/config/db.php';
 require __DIR__ . '/includes/auth_import.php';
 
 // Liaison A → B en temps réel : le journal est relu et injecté dans MySQL dès qu'il change.
-$logPath = getenv('AUTH_LOG') ?: __DIR__ . '/../travail-a-analyseur-logs/examples/auth_test.log';
-$whitelistPath = getenv('WHITELIST_FILE') ?: __DIR__ . '/../travail-a-analyseur-logs/examples/whitelist.txt';
 $syncError = '';
 try {
-    syncAuthLog($pdo, $logPath, $whitelistPath, 5, 5);
+    syncConfiguredAuthLog($pdo);
 } catch (Throwable $error) {
     $syncError = $error->getMessage();
 }
@@ -71,10 +69,14 @@ for ($i = 23; $i >= 0; $i--) {
 <html lang="fr">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SSH Guard — Tableau de bord</title><link rel="stylesheet" href="assets/style.css">
+  <title>SSH Guard — Tableau de bord</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="topbar"><div><h1>SSHGUARD</h1></div><a class="button" href="export_csv.php">Exporter CSV</a></header>
+<header class="topbar"><div><h1>SSHGUARD</h1></div><nav class="top-actions" aria-label="Exporter les rapports"><a class="button" href="export_csv.php">Exporter CSV</a><a class="button" href="export_html.php" target="_blank" rel="noopener">Exporter HTML</a></nav></header>
 <main class="container">
   <?php if ($message !== ''): ?><p class="notice" role="status"><?= e($message) ?></p><?php endif; ?>
   <?php if ($syncError !== ''): ?><p class="notice" role="alert">Synchronisation du journal impossible : <?= e($syncError) ?></p><?php endif; ?>
