@@ -1,0 +1,948 @@
+2026-12-16T06:55:01.583669+00:00 srv01 CRON[2486]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T06:55:01.657440+00:00 srv01 CRON[2486]: pam_unix(cron:session): session closed for user root
+2026-12-16T07:05:01.712611+00:00 srv01 CRON[2498]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T07:05:01.741135+00:00 srv01 CRON[2498]: pam_unix(cron:session): session closed for user root
+2026-12-16T07:15:01.795407+00:00 srv01 CRON[2511]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T07:15:01.831048+00:00 srv01 CRON[2511]: pam_unix(cron:session): session closed for user root
+2026-12-16T07:17:01.861208+00:00 srv01 CRON[2516]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T07:17:01.895905+00:00 srv01 CRON[2516]: pam_unix(cron:session): session closed for user root
+2026-12-16T07:25:01.938048+00:00 srv01 CRON[2533]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T07:25:01.968718+00:00 srv01 CRON[2533]: pam_unix(cron:session): session closed for user root
+2026-12-16T07:28:15.260731+00:00 srv01 sshd[2538]: Accepted password for espoir from 192.168.64.1 port 60451 ssh2
+2026-12-16T07:28:15.276947+00:00 srv01 sshd[2538]: pam_unix(sshd:session): session opened for user espoir(uid=1000) by espoir(uid=0)
+2026-12-16T07:28:15.330214+00:00 srv01 systemd-logind[828]: New session 14 of user espoir.
+2026-12-16T07:35:02.005133+00:00 srv01 CRON[2660]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T07:35:02.032329+00:00 srv01 CRON[2660]: pam_unix(cron:session): session closed for user root
+2026-12-16T07:45:01.160712+00:00 srv01 CRON[2673]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T07:45:01.202364+00:00 srv01 CRON[2673]: pam_unix(cron:session): session closed for user root
+2026-12-16T07:55:01.464670+00:00 srv01 CRON[2693]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T07:55:01.663721+00:00 srv01 CRON[2693]: pam_unix(cron:session): session closed for user root
+2026-12-16T08:05:01.835120+00:00 srv01 CRON[2707]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T08:05:01.938381+00:00 srv01 CRON[2707]: pam_unix(cron:session): session closed for user root
+2026-12-16T08:15:01.991990+00:00 srv01 CRON[2820]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T08:15:02.024655+00:00 srv01 CRON[2820]: pam_unix(cron:session): session closed for user root
+2026-12-16T08:17:01.063120+00:00 srv01 CRON[2948]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T08:17:01.101166+00:00 srv01 CRON[2948]: pam_unix(cron:session): session closed for user root
+2026-12-16T08:25:01.164734+00:00 srv01 CRON[2958]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T08:25:01.213156+00:00 srv01 CRON[2958]: pam_unix(cron:session): session closed for user root
+2026-12-16T08:35:01.265181+00:00 srv01 CRON[2974]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T08:35:01.320563+00:00 srv01 CRON[2974]: pam_unix(cron:session): session closed for user root
+2026-12-16T08:45:01.360022+00:00 srv01 CRON[2986]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T08:45:01.384238+00:00 srv01 CRON[2986]: pam_unix(cron:session): session closed for user root
+2026-12-16T08:51:13.074308+00:00 srv01 sshd[3005]: Received disconnect from 192.168.64.128 port 43392:11: Bye Bye [preauth]
+2026-12-16T08:51:13.075674+00:00 srv01 sshd[3005]: Disconnected from authenticating user root 192.168.64.128 port 43392 [preauth]
+2026-12-16T08:51:13.537563+00:00 srv01 sshd[3007]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-16T08:51:13.561080+00:00 srv01 sshd[3010]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-16T08:51:13.568212+00:00 srv01 sshd[3008]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-16T08:51:13.576196+00:00 srv01 sshd[3009]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-16T08:51:15.950489+00:00 srv01 sshd[3007]: Failed password for root from 192.168.64.128 port 43404 ssh2
+2026-12-16T08:51:15.968725+00:00 srv01 sshd[3010]: Failed password for root from 192.168.64.128 port 43412 ssh2
+2026-12-16T08:51:15.976298+00:00 srv01 sshd[3008]: Failed password for root from 192.168.64.128 port 43410 ssh2
+2026-12-16T08:51:15.984727+00:00 srv01 sshd[3009]: Failed password for root from 192.168.64.128 port 43416 ssh2
+2026-12-16T08:51:19.568477+00:00 srv01 sshd[3007]: Failed password for root from 192.168.64.128 port 43404 ssh2
+2026-12-16T08:51:19.595467+00:00 srv01 sshd[3008]: Failed password for root from 192.168.64.128 port 43410 ssh2
+2026-12-16T08:51:19.620504+00:00 srv01 sshd[3009]: Failed password for root from 192.168.64.128 port 43416 ssh2
+2026-12-16T08:51:19.636386+00:00 srv01 sshd[3010]: Failed password for root from 192.168.64.128 port 43412 ssh2
+2026-12-16T08:51:19.651282+00:00 srv01 sshd[3007]: Connection closed by authenticating user root 192.168.64.128 port 43404 [preauth]
+2026-12-16T08:51:19.661561+00:00 srv01 sshd[3007]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-16T08:51:19.693635+00:00 srv01 sshd[3008]: Connection closed by authenticating user root 192.168.64.128 port 43410 [preauth]
+2026-12-16T08:51:19.719145+00:00 srv01 sshd[3008]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-16T08:51:19.722499+00:00 srv01 sshd[3010]: Connection closed by authenticating user root 192.168.64.128 port 43412 [preauth]
+2026-12-16T08:51:19.725200+00:00 srv01 sshd[3009]: Connection closed by authenticating user root 192.168.64.128 port 43416 [preauth]
+2026-12-16T08:51:19.727585+00:00 srv01 sshd[3010]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-16T08:51:19.733344+00:00 srv01 sshd[3009]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-16T08:52:51.267546+00:00 srv01 sshd[3015]: Received disconnect from 192.168.64.128 port 34576:11: Bye Bye [preauth]
+2026-12-16T08:52:51.273200+00:00 srv01 sshd[3015]: Disconnected from authenticating user root 192.168.64.128 port 34576 [preauth]
+2026-12-16T08:52:51.707471+00:00 srv01 sshd[3017]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-16T08:52:51.736308+00:00 srv01 sshd[3020]: Invalid user ubuntu from 192.168.64.128 port 34602
+2026-12-16T08:52:51.749103+00:00 srv01 sshd[3018]: Invalid user user from 192.168.64.128 port 34584
+2026-12-16T08:52:51.755315+00:00 srv01 sshd[3019]: Invalid user admin from 192.168.64.128 port 34600
+2026-12-16T08:52:51.767157+00:00 srv01 sshd[3020]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-16T08:52:51.768390+00:00 srv01 sshd[3020]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-16T08:52:51.786165+00:00 srv01 sshd[3018]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-16T08:52:51.786877+00:00 srv01 sshd[3018]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-16T08:52:51.788315+00:00 srv01 sshd[3019]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-16T08:52:51.789008+00:00 srv01 sshd[3019]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-16T08:52:54.244305+00:00 srv01 sshd[3017]: Failed password for root from 192.168.64.128 port 34580 ssh2
+2026-12-16T08:52:54.301378+00:00 srv01 sshd[3020]: Failed password for invalid user ubuntu from 192.168.64.128 port 34602 ssh2
+2026-12-16T08:52:54.320382+00:00 srv01 sshd[3018]: Failed password for invalid user user from 192.168.64.128 port 34584 ssh2
+2026-12-16T08:52:54.328482+00:00 srv01 sshd[3019]: Failed password for invalid user admin from 192.168.64.128 port 34600 ssh2
+2026-12-16T08:52:54.379063+00:00 srv01 sshd[3018]: Received disconnect from 192.168.64.128 port 34584:11: Bye Bye [preauth]
+2026-12-16T08:52:54.382551+00:00 srv01 sshd[3018]: Disconnected from invalid user user 192.168.64.128 port 34584 [preauth]
+2026-12-16T08:52:54.641238+00:00 srv01 sshd[3025]: Invalid user oracle from 192.168.64.128 port 34614
+2026-12-16T08:52:54.733194+00:00 srv01 sshd[3025]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-16T08:52:54.739127+00:00 srv01 sshd[3025]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-16T08:52:55.781593+00:00 srv01 sshd[3017]: Received disconnect from 192.168.64.128 port 34580:11: Bye Bye [preauth]
+2026-12-16T08:52:55.794466+00:00 srv01 sshd[3017]: Disconnected from authenticating user root 192.168.64.128 port 34580 [preauth]
+2026-12-16T08:52:56.088972+00:00 srv01 sshd[3020]: Connection closed by invalid user ubuntu 192.168.64.128 port 34602 [preauth]
+2026-12-16T08:52:56.190645+00:00 srv01 sshd[3019]: Connection closed by invalid user admin 192.168.64.128 port 34600 [preauth]
+2026-12-16T08:52:56.447942+00:00 srv01 sshd[3027]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:52:57.017676+00:00 srv01 sshd[3025]: Failed password for invalid user oracle from 192.168.64.128 port 34614 ssh2
+2026-12-16T08:52:58.077709+00:00 srv01 sshd[3025]: Connection closed by invalid user oracle 192.168.64.128 port 34614 [preauth]
+2026-12-16T08:52:58.668727+00:00 srv01 sshd[3027]: Failed password for victime from 192.168.64.128 port 51410 ssh2
+2026-12-16T08:53:00.534663+00:00 srv01 sshd[3027]: Connection closed by authenticating user victime 192.168.64.128 port 51410 [preauth]
+2026-12-16T08:54:42.994957+00:00 srv01 sshd[3030]: Received disconnect from 192.168.64.128 port 39274:11: Bye Bye [preauth]
+2026-12-16T08:54:42.996209+00:00 srv01 sshd[3030]: Disconnected from authenticating user victime 192.168.64.128 port 39274 [preauth]
+2026-12-16T08:54:44.397478+00:00 srv01 sshd[3035]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:54:44.407420+00:00 srv01 sshd[3034]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:54:44.419527+00:00 srv01 sshd[3032]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:54:44.422394+00:00 srv01 sshd[3033]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:54:45.987727+00:00 srv01 sshd[3035]: Failed password for victime from 192.168.64.128 port 39318 ssh2
+2026-12-16T08:54:46.006396+00:00 srv01 sshd[3034]: Failed password for victime from 192.168.64.128 port 39306 ssh2
+2026-12-16T08:54:46.017727+00:00 srv01 sshd[3033]: Failed password for victime from 192.168.64.128 port 39294 ssh2
+2026-12-16T08:54:46.026402+00:00 srv01 sshd[3032]: Failed password for victime from 192.168.64.128 port 39288 ssh2
+2026-12-16T08:54:50.601709+00:00 srv01 sshd[3034]: Failed password for victime from 192.168.64.128 port 39306 ssh2
+2026-12-16T08:54:50.610515+00:00 srv01 sshd[3033]: Failed password for victime from 192.168.64.128 port 39294 ssh2
+2026-12-16T08:54:50.815286+00:00 srv01 sshd[3035]: Failed password for victime from 192.168.64.128 port 39318 ssh2
+2026-12-16T08:54:50.822616+00:00 srv01 sshd[3032]: Failed password for victime from 192.168.64.128 port 39288 ssh2
+2026-12-16T08:54:52.493669+00:00 srv01 sshd[3032]: Connection closed by authenticating user victime 192.168.64.128 port 39288 [preauth]
+2026-12-16T08:54:52.508459+00:00 srv01 sshd[3032]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:54:52.529412+00:00 srv01 sshd[3035]: Connection closed by authenticating user victime 192.168.64.128 port 39318 [preauth]
+2026-12-16T08:54:52.539706+00:00 srv01 sshd[3035]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:54:52.596427+00:00 srv01 sshd[3034]: Connection closed by authenticating user victime 192.168.64.128 port 39306 [preauth]
+2026-12-16T08:54:52.604245+00:00 srv01 sshd[3034]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:54:52.619695+00:00 srv01 sshd[3033]: Connection closed by authenticating user victime 192.168.64.128 port 39294 [preauth]
+2026-12-16T08:54:52.622411+00:00 srv01 sshd[3033]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:55:01.473387+00:00 srv01 CRON[3040]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T08:55:01.545427+00:00 srv01 CRON[3040]: pam_unix(cron:session): session closed for user root
+2026-12-16T08:55:53.247644+00:00 srv01 sshd[3044]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:55:54.631705+00:00 srv01 sshd[3044]: Failed password for victime from 192.168.64.128 port 58874 ssh2
+2026-12-16T08:56:11.216107+00:00 srv01 sshd[3044]: Failed password for victime from 192.168.64.128 port 58874 ssh2
+2026-12-16T08:56:36.208381+00:00 srv01 sshd[3044]: Failed password for victime from 192.168.64.128 port 58874 ssh2
+2026-12-16T08:56:36.579041+00:00 srv01 sshd[3044]: Connection closed by authenticating user victime 192.168.64.128 port 58874 [preauth]
+2026-12-16T08:56:36.582468+00:00 srv01 sshd[3044]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-16T08:59:50.501203+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash victime
+2026-12-16T08:59:50.525456+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T08:59:50.600328+00:00 srv01 useradd[3053]: failed adding user 'victime', exit code: 9
+2026-12-16T08:59:50.613999+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T09:01:19.692110+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/sbin/chpasswd
+2026-12-16T09:01:19.703131+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T09:01:19.952445+00:00 srv01 chpasswd[3059]: pam_unix(chpasswd:chauthtok): password changed for victime
+2026-12-16T09:01:19.977627+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T09:01:51.374698+00:00 srv01 sshd[3062]: Accepted password for victime from 192.168.64.128 port 51936 ssh2
+2026-12-16T09:01:51.405619+00:00 srv01 sshd[3062]: pam_unix(sshd:session): session opened for user victime(uid=1001) by victime(uid=0)
+2026-12-16T09:01:51.522258+00:00 srv01 systemd-logind[828]: New session 25 of user victime.
+2026-12-16T09:01:51.849957+00:00 srv01 (systemd): pam_unix(systemd-user:session): session opened for user victime(uid=1001) by victime(uid=0)
+2026-12-16T09:02:18.773550+00:00 srv01 sshd[3175]: Received disconnect from 192.168.64.128 port 51936:11: disconnected by user
+2026-12-16T09:02:18.779417+00:00 srv01 sshd[3175]: Disconnected from user victime 192.168.64.128 port 51936
+2026-12-16T09:02:18.785530+00:00 srv01 sshd[3062]: pam_unix(sshd:session): session closed for user victime
+2026-12-16T09:02:18.852679+00:00 srv01 systemd-logind[828]: Session 25 logged out. Waiting for processes to exit.
+2026-12-16T09:02:18.870138+00:00 srv01 systemd-logind[828]: Removed session 25.
+2026-12-16T09:02:29.305714+00:00 srv01 (sd-pam): pam_unix(systemd-user:session): session closed for user victime
+2026-12-16T09:04:23.250419+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /home/espoir/projet_informatique/auth_test.log
+2026-12-16T09:04:23.311723+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T09:04:23.367545+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T09:05:01.685518+00:00 srv01 CRON[3206]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T09:05:01.727130+00:00 srv01 CRON[3206]: pam_unix(cron:session): session closed for user root
+2026-12-16T09:05:45.986378+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/bin/chown espoir:espoir /home/espoir/projet_informatique/auth_test.log
+2026-12-16T09:05:46.006451+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T09:05:46.034376+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T09:14:45.708764+00:00 srv01 systemd-logind[828]: The system will reboot now!
+2026-12-16T09:22:16.331964+00:00 srv01 sshd[2538]: pam_unix(sshd:session): session closed for user espoir
+2026-12-16T09:22:16.912112+00:00 srv01 systemd-logind[828]: Session 14 logged out. Waiting for processes to exit.
+2026-12-16T09:22:16.981344+00:00 srv01 systemd-logind[828]: Removed session 14.
+2026-12-16T09:39:29.869740+00:00 srv01 systemd-logind[828]: Delay lock is active (UID 0/root, PID 885/unattended-upgr) but inhibitor timeout is reached.
+2026-12-16T09:39:29.877984+00:00 srv01 systemd-logind[828]: System is rebooting.
+2026-12-16T09:40:59.980134+00:00 srv01 systemd-logind[828]: Watching system buttons on /dev/input/event0 (Power Button)
+2026-12-16T09:40:59.980182+00:00 srv01 systemd-logind[828]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+2026-12-16T09:40:59.980230+00:00 srv01 systemd-logind[828]: New seat seat0.
+2026-12-16T09:40:59.985245+00:00 srv01 polkitd[821]: Loading rules from directory /etc/polkit-1/rules.d
+2026-12-16T09:40:59.985396+00:00 srv01 polkitd[821]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-12-16T09:40:59.985440+00:00 srv01 polkitd[821]: Finished loading, compiling and executing 6 rules
+2026-12-16T09:40:59.985569+00:00 srv01 polkitd[821]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-12-16T09:41:00.450701+00:00 srv01 sshd[1483]: Server listening on 0.0.0.0 port 22.
+2026-12-16T09:41:00.455701+00:00 srv01 sshd[1483]: Server listening on :: port 22.
+2026-12-16T09:41:10.825603+00:00 srv01 login[912]: PAM unable to dlopen(pam_lastlog.so): /usr/lib/security/pam_lastlog.so: cannot open shared object file: No such file or directory
+2026-12-16T09:41:10.826803+00:00 srv01 login[912]: PAM adding faulty module: pam_lastlog.so
+2026-12-16T09:41:19.787572+00:00 srv01 login[912]: pam_unix(login:session): session opened for user espoir(uid=1000) by espoir(uid=0)
+2026-12-16T09:41:19.851202+00:00 srv01 systemd-logind[828]: New session 1 of user espoir.
+2026-12-16T09:41:19.993706+00:00 srv01 (systemd): pam_unix(systemd-user:session): session opened for user espoir(uid=1000) by espoir(uid=0)
+2026-12-16T09:45:02.012508+00:00 srv01 CRON[1754]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T09:45:02.029527+00:00 srv01 CRON[1754]: pam_unix(cron:session): session closed for user root
+2026-12-16T09:55:01.081719+00:00 srv01 CRON[1770]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T09:55:01.098584+00:00 srv01 CRON[1770]: pam_unix(cron:session): session closed for user root
+2026-12-16T10:05:01.134585+00:00 srv01 CRON[1795]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T10:05:01.150820+00:00 srv01 CRON[1795]: pam_unix(cron:session): session closed for user root
+2026-12-16T10:07:02.986663+00:00 srv01 sshd[1799]: Accepted password for espoir from 192.168.64.1 port 59221 ssh2
+2026-12-16T10:07:02.996785+00:00 srv01 sshd[1799]: pam_unix(sshd:session): session opened for user espoir(uid=1000) by espoir(uid=0)
+2026-12-16T10:07:03.019527+00:00 srv01 systemd-logind[828]: New session 6 of user espoir.
+2026-12-16T10:07:04.686755+00:00 srv01 sshd[1855]: Received disconnect from 192.168.64.1 port 59221:11: disconnected by user
+2026-12-16T10:07:04.691712+00:00 srv01 sshd[1855]: Disconnected from user espoir 192.168.64.1 port 59221
+2026-12-16T10:07:04.694499+00:00 srv01 sshd[1799]: pam_unix(sshd:session): session closed for user espoir
+2026-12-16T10:07:04.716148+00:00 srv01 systemd-logind[828]: Session 6 logged out. Waiting for processes to exit.
+2026-12-16T10:07:04.721736+00:00 srv01 systemd-logind[828]: Removed session 6.
+2026-12-16T10:15:01.197957+00:00 srv01 CRON[1865]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T10:15:01.215179+00:00 srv01 CRON[1865]: pam_unix(cron:session): session closed for user root
+2026-12-16T10:17:01.242759+00:00 srv01 CRON[1871]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T10:17:01.258561+00:00 srv01 CRON[1871]: pam_unix(cron:session): session closed for user root
+2026-12-16T10:25:01.287468+00:00 srv01 CRON[1882]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T10:25:01.301601+00:00 srv01 CRON[1882]: pam_unix(cron:session): session closed for user root
+2026-12-16T10:25:07.274952+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/sbin/ufw allow 22/tcp
+2026-12-16T10:25:07.281116+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T10:25:07.598102+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T10:25:37.909065+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/sbin/ufw --force enable
+2026-12-16T10:25:37.913218+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T10:25:39.395412+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T10:26:59.625580+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+2026-12-16T10:26:59.634014+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T10:26:59.851597+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T10:29:57.915757+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/sbin/ufw insert 1 deny from 192.168.64.130 to any
+2026-12-16T10:29:57.921912+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T10:29:58.357700+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T10:30:35.107972+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+2026-12-16T10:30:35.115705+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T10:30:35.328642+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T10:35:01.341589+00:00 srv01 CRON[2118]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T10:35:01.359208+00:00 srv01 CRON[2118]: pam_unix(cron:session): session closed for user root
+2026-12-16T10:45:01.414727+00:00 srv01 CRON[2131]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T10:45:01.429778+00:00 srv01 CRON[2131]: pam_unix(cron:session): session closed for user root
+2026-12-16T10:45:34.337660+00:00 srv01 sshd[2129]: Accepted password for victime from 192.168.64.128 port 46658 ssh2
+2026-12-16T10:45:34.349491+00:00 srv01 sshd[2129]: pam_unix(sshd:session): session opened for user victime(uid=1001) by victime(uid=0)
+2026-12-16T10:45:34.424166+00:00 srv01 systemd-logind[828]: New session 12 of user victime.
+2026-12-16T10:45:34.548609+00:00 srv01 (systemd): pam_unix(systemd-user:session): session opened for user victime(uid=1001) by victime(uid=0)
+2026-12-16T10:49:06.089440+00:00 srv01 sshd[2266]: Received disconnect from 192.168.64.128 port 46658:11: disconnected by user
+2026-12-16T10:49:06.093536+00:00 srv01 sshd[2266]: Disconnected from user victime 192.168.64.128 port 46658
+2026-12-16T10:49:06.097997+00:00 srv01 sshd[2129]: pam_unix(sshd:session): session closed for user victime
+2026-12-16T10:49:06.119188+00:00 srv01 systemd-logind[828]: Session 12 logged out. Waiting for processes to exit.
+2026-12-16T10:49:06.128115+00:00 srv01 systemd-logind[828]: Removed session 12.
+2026-12-16T10:49:16.515150+00:00 srv01 (sd-pam): pam_unix(systemd-user:session): session closed for user victime
+2026-12-16T10:52:45.938016+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/sbin/ufw delete 1
+2026-12-16T10:52:45.943606+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T10:52:51.145911+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T10:53:01.214932+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/sbin/ufw insert 1 deny from 192.168.64.128 to any
+2026-12-16T10:53:01.223933+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T10:53:01.716547+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T10:54:21.547207+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/sbin/ufw delete 1
+2026-12-16T10:54:21.551799+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-16T10:54:28.028573+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-16T10:55:01.462061+00:00 srv01 CRON[2405]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T10:55:01.476787+00:00 srv01 CRON[2405]: pam_unix(cron:session): session closed for user root
+2026-12-16T11:05:01.644823+00:00 srv01 CRON[2416]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T11:05:01.681673+00:00 srv01 CRON[2416]: pam_unix(cron:session): session closed for user root
+2026-12-16T11:15:01.735260+00:00 srv01 CRON[2434]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T11:15:01.750710+00:00 srv01 CRON[2434]: pam_unix(cron:session): session closed for user root
+2026-12-16T11:17:01.796085+00:00 srv01 CRON[2439]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T11:17:01.814860+00:00 srv01 CRON[2439]: pam_unix(cron:session): session closed for user root
+2026-12-16T11:25:01.875994+00:00 srv01 CRON[2449]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T11:25:01.892922+00:00 srv01 CRON[2449]: pam_unix(cron:session): session closed for user root
+2026-12-16T11:35:01.936826+00:00 srv01 CRON[2462]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T11:35:01.954494+00:00 srv01 CRON[2462]: pam_unix(cron:session): session closed for user root
+2026-12-16T11:45:02.099050+00:00 srv01 CRON[2474]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T11:45:02.205871+00:00 srv01 CRON[2474]: pam_unix(cron:session): session closed for user root
+2026-12-16T11:55:01.298062+00:00 srv01 CRON[2488]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T11:55:01.337088+00:00 srv01 CRON[2488]: pam_unix(cron:session): session closed for user root
+2026-12-16T12:05:01.398020+00:00 srv01 CRON[2503]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T12:05:01.426076+00:00 srv01 CRON[2503]: pam_unix(cron:session): session closed for user root
+2026-12-16T12:35:05.053902+00:00 srv01 CRON[2526]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T12:35:05.092061+00:00 srv01 CRON[2526]: pam_unix(cron:session): session closed for user root
+2026-12-16T12:45:01.222105+00:00 srv01 CRON[2540]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T12:45:01.276165+00:00 srv01 CRON[2540]: pam_unix(cron:session): session closed for user root
+2026-12-16T12:55:01.526068+00:00 srv01 CRON[2557]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T12:55:01.582885+00:00 srv01 CRON[2557]: pam_unix(cron:session): session closed for user root
+2026-12-16T13:05:01.769250+00:00 srv01 CRON[2579]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T13:05:01.902970+00:00 srv01 CRON[2579]: pam_unix(cron:session): session closed for user root
+2026-12-16T13:15:01.201269+00:00 srv01 CRON[2594]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T13:15:01.325040+00:00 srv01 CRON[2594]: pam_unix(cron:session): session closed for user root
+2026-12-16T13:17:01.396017+00:00 srv01 CRON[2600]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T13:17:01.449046+00:00 srv01 CRON[2600]: pam_unix(cron:session): session closed for user root
+2026-12-16T13:25:01.510223+00:00 srv01 CRON[2614]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T13:25:01.538675+00:00 srv01 CRON[2614]: pam_unix(cron:session): session closed for user root
+2026-12-16T13:35:01.794484+00:00 srv01 CRON[2632]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T13:35:01.872830+00:00 srv01 CRON[2632]: pam_unix(cron:session): session closed for user root
+2026-12-16T13:45:02.105002+00:00 srv01 CRON[2646]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T13:45:02.139794+00:00 srv01 CRON[2646]: pam_unix(cron:session): session closed for user root
+2026-12-16T13:55:01.401935+00:00 srv01 CRON[2663]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T13:55:01.562274+00:00 srv01 CRON[2663]: pam_unix(cron:session): session closed for user root
+2026-12-16T14:05:01.765926+00:00 srv01 CRON[2680]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T14:05:01.862857+00:00 srv01 CRON[2680]: pam_unix(cron:session): session closed for user root
+2026-12-16T14:15:02.192039+00:00 srv01 CRON[2696]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T14:15:02.304732+00:00 srv01 CRON[2696]: pam_unix(cron:session): session closed for user root
+2026-12-16T14:17:01.518948+00:00 srv01 CRON[2700]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T14:17:01.754044+00:00 srv01 CRON[2700]: pam_unix(cron:session): session closed for user root
+2026-12-16T14:25:01.941720+00:00 srv01 CRON[2714]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T14:25:02.064695+00:00 srv01 CRON[2714]: pam_unix(cron:session): session closed for user root
+2026-12-16T14:35:01.228897+00:00 srv01 CRON[2735]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T14:35:01.305010+00:00 srv01 CRON[2735]: pam_unix(cron:session): session closed for user root
+2026-12-16T14:45:01.454903+00:00 srv01 CRON[2751]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T14:45:01.521849+00:00 srv01 CRON[2751]: pam_unix(cron:session): session closed for user root
+2026-12-16T14:55:01.677186+00:00 srv01 CRON[2767]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T14:55:01.815087+00:00 srv01 CRON[2767]: pam_unix(cron:session): session closed for user root
+2026-12-16T15:05:02.000173+00:00 srv01 CRON[2785]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T15:05:02.169157+00:00 srv01 CRON[2785]: pam_unix(cron:session): session closed for user root
+2026-12-16T15:15:01.316047+00:00 srv01 CRON[2805]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T15:15:01.372977+00:00 srv01 CRON[2805]: pam_unix(cron:session): session closed for user root
+2026-12-16T15:17:01.497990+00:00 srv01 CRON[2809]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T15:17:01.615831+00:00 srv01 CRON[2809]: pam_unix(cron:session): session closed for user root
+2026-12-16T15:25:01.884191+00:00 srv01 CRON[2823]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T15:25:01.913258+00:00 srv01 CRON[2823]: pam_unix(cron:session): session closed for user root
+2026-12-16T15:35:02.167224+00:00 srv01 CRON[2840]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T15:35:02.315095+00:00 srv01 CRON[2840]: pam_unix(cron:session): session closed for user root
+2026-12-16T15:45:01.672303+00:00 srv01 CRON[2853]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T15:45:01.755500+00:00 srv01 CRON[2853]: pam_unix(cron:session): session closed for user root
+2026-12-16T15:55:01.801181+00:00 srv01 CRON[2865]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T15:55:01.821687+00:00 srv01 CRON[2865]: pam_unix(cron:session): session closed for user root
+2026-12-16T16:05:01.873303+00:00 srv01 CRON[2877]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T16:05:01.890948+00:00 srv01 CRON[2877]: pam_unix(cron:session): session closed for user root
+2026-12-16T16:15:01.920790+00:00 srv01 CRON[2896]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T16:15:01.939740+00:00 srv01 CRON[2896]: pam_unix(cron:session): session closed for user root
+2026-12-16T16:17:02.134842+00:00 srv01 CRON[2902]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T16:17:02.326897+00:00 srv01 CRON[2902]: pam_unix(cron:session): session closed for user root
+2026-12-16T16:25:01.564035+00:00 srv01 CRON[2915]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T16:25:01.767057+00:00 srv01 CRON[2915]: pam_unix(cron:session): session closed for user root
+2026-12-16T16:35:02.017834+00:00 srv01 CRON[2930]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T16:35:02.214833+00:00 srv01 CRON[2930]: pam_unix(cron:session): session closed for user root
+2026-12-16T16:45:01.450818+00:00 srv01 CRON[2950]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T16:45:01.524964+00:00 srv01 CRON[2950]: pam_unix(cron:session): session closed for user root
+2026-12-16T16:55:01.759710+00:00 srv01 CRON[2967]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T16:55:01.831070+00:00 srv01 CRON[2967]: pam_unix(cron:session): session closed for user root
+2026-12-16T17:05:01.883741+00:00 srv01 CRON[2978]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T17:05:01.901047+00:00 srv01 CRON[2978]: pam_unix(cron:session): session closed for user root
+2026-12-16T17:15:01.944795+00:00 srv01 CRON[2990]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T17:15:01.968916+00:00 srv01 CRON[2990]: pam_unix(cron:session): session closed for user root
+2026-12-16T17:17:02.005702+00:00 srv01 CRON[2995]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T17:17:02.020570+00:00 srv01 CRON[2995]: pam_unix(cron:session): session closed for user root
+2026-12-16T17:25:01.216884+00:00 srv01 CRON[3005]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T17:25:01.234085+00:00 srv01 CRON[3005]: pam_unix(cron:session): session closed for user root
+2026-12-16T17:35:01.276635+00:00 srv01 CRON[3024]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T17:35:01.312698+00:00 srv01 CRON[3024]: pam_unix(cron:session): session closed for user root
+2026-12-16T17:45:01.520325+00:00 srv01 CRON[3039]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T17:45:01.561788+00:00 srv01 CRON[3039]: pam_unix(cron:session): session closed for user root
+2026-12-16T18:21:32.261914+00:00 srv01 CRON[3053]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T18:21:32.379443+00:00 srv01 CRON[3053]: pam_unix(cron:session): session closed for user root
+2026-12-16T19:05:01.258155+00:00 srv01 CRON[3095]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T19:05:01.303215+00:00 srv01 CRON[3095]: pam_unix(cron:session): session closed for user root
+2026-12-16T19:15:01.382367+00:00 srv01 CRON[3114]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T19:15:01.446486+00:00 srv01 CRON[3114]: pam_unix(cron:session): session closed for user root
+2026-12-16T19:17:01.502104+00:00 srv01 CRON[3119]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T19:17:01.539483+00:00 srv01 CRON[3119]: pam_unix(cron:session): session closed for user root
+2026-12-16T19:25:01.600145+00:00 srv01 CRON[3129]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T19:25:01.625424+00:00 srv01 CRON[3129]: pam_unix(cron:session): session closed for user root
+2026-12-16T19:35:01.662115+00:00 srv01 CRON[3144]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T19:35:01.700294+00:00 srv01 CRON[3144]: pam_unix(cron:session): session closed for user root
+2026-12-16T19:45:01.759479+00:00 srv01 CRON[3156]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T19:45:01.800785+00:00 srv01 CRON[3156]: pam_unix(cron:session): session closed for user root
+2026-12-16T19:55:01.922330+00:00 srv01 CRON[3167]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T19:55:01.972034+00:00 srv01 CRON[3167]: pam_unix(cron:session): session closed for user root
+2026-12-16T20:05:02.050982+00:00 srv01 CRON[3187]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T20:05:02.117456+00:00 srv01 CRON[3187]: pam_unix(cron:session): session closed for user root
+2026-12-16T20:15:01.183241+00:00 srv01 CRON[3205]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T20:15:01.233242+00:00 srv01 CRON[3205]: pam_unix(cron:session): session closed for user root
+2026-12-16T20:17:01.291144+00:00 srv01 CRON[3209]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T20:17:01.338254+00:00 srv01 CRON[3209]: pam_unix(cron:session): session closed for user root
+2026-12-16T20:25:01.395497+00:00 srv01 CRON[3219]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T20:25:01.444039+00:00 srv01 CRON[3219]: pam_unix(cron:session): session closed for user root
+2026-12-16T20:35:01.566349+00:00 srv01 CRON[3238]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T20:35:01.660047+00:00 srv01 CRON[3238]: pam_unix(cron:session): session closed for user root
+2026-12-16T20:45:01.727818+00:00 srv01 CRON[3254]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T20:45:01.756865+00:00 srv01 CRON[3254]: pam_unix(cron:session): session closed for user root
+2026-12-16T21:55:01.519821+00:00 srv01 CRON[3419]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T21:55:01.536346+00:00 srv01 CRON[3419]: pam_unix(cron:session): session closed for user root
+2026-12-16T22:05:01.569071+00:00 srv01 CRON[3431]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T22:05:01.595954+00:00 srv01 CRON[3431]: pam_unix(cron:session): session closed for user root
+2026-12-16T22:15:01.639064+00:00 srv01 CRON[3458]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T22:15:01.669933+00:00 srv01 CRON[3458]: pam_unix(cron:session): session closed for user root
+2026-12-16T22:17:01.702295+00:00 srv01 CRON[3462]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T22:17:01.729891+00:00 srv01 CRON[3462]: pam_unix(cron:session): session closed for user root
+2026-12-16T22:25:01.045133+00:00 srv01 CRON[3472]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T22:25:01.074381+00:00 srv01 CRON[3472]: pam_unix(cron:session): session closed for user root
+2026-12-16T22:35:01.105792+00:00 srv01 CRON[3483]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T22:35:01.131023+00:00 srv01 CRON[3483]: pam_unix(cron:session): session closed for user root
+2026-12-16T22:45:01.169012+00:00 srv01 CRON[3494]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T22:45:01.200928+00:00 srv01 CRON[3494]: pam_unix(cron:session): session closed for user root
+2026-12-16T22:55:01.228594+00:00 srv01 CRON[3505]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T22:55:01.246922+00:00 srv01 CRON[3505]: pam_unix(cron:session): session closed for user root
+2026-12-16T23:05:01.283428+00:00 srv01 CRON[3517]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T23:05:01.305303+00:00 srv01 CRON[3517]: pam_unix(cron:session): session closed for user root
+2026-12-16T23:15:01.331169+00:00 srv01 CRON[3529]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T23:15:01.347824+00:00 srv01 CRON[3529]: pam_unix(cron:session): session closed for user root
+2026-12-16T23:17:01.369533+00:00 srv01 CRON[3533]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T23:17:01.399930+00:00 srv01 CRON[3533]: pam_unix(cron:session): session closed for user root
+2026-12-16T23:25:01.433165+00:00 srv01 CRON[3545]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T23:25:01.452365+00:00 srv01 CRON[3545]: pam_unix(cron:session): session closed for user root
+2026-12-16T23:35:01.484884+00:00 srv01 CRON[3565]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T23:35:01.496423+00:00 srv01 CRON[3565]: pam_unix(cron:session): session closed for user root
+2026-12-16T23:45:01.527499+00:00 srv01 CRON[3576]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T23:45:01.549530+00:00 srv01 CRON[3576]: pam_unix(cron:session): session closed for user root
+2026-12-16T23:55:01.578013+00:00 srv01 CRON[3588]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T23:55:01.596912+00:00 srv01 CRON[3588]: pam_unix(cron:session): session closed for user root
+2026-12-16T23:59:01.625994+00:00 srv01 CRON[3591]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-16T23:59:01.655182+00:00 srv01 CRON[3591]: pam_unix(cron:session): session closed for user root
+2026-12-17T00:05:01.686286+00:00 srv01 CRON[3613]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T00:05:01.710053+00:00 srv01 CRON[3613]: pam_unix(cron:session): session closed for user root
+2026-12-17T00:15:01.738329+00:00 srv01 CRON[3636]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T00:15:01.766319+00:00 srv01 CRON[3636]: pam_unix(cron:session): session closed for user root
+2026-12-17T00:17:01.794914+00:00 srv01 CRON[3639]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T00:17:01.815950+00:00 srv01 CRON[3639]: pam_unix(cron:session): session closed for user root
+2026-12-17T04:05:01.795012+00:00 srv01 CRON[3716]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T04:05:01.838270+00:00 srv01 CRON[3716]: pam_unix(cron:session): session closed for user root
+2026-12-17T04:15:01.935162+00:00 srv01 CRON[3730]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T04:15:01.975658+00:00 srv01 CRON[3730]: pam_unix(cron:session): session closed for user root
+2026-12-17T04:17:02.018993+00:00 srv01 CRON[3733]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T04:17:02.056576+00:00 srv01 CRON[3733]: pam_unix(cron:session): session closed for user root
+2026-12-17T04:25:01.101086+00:00 srv01 CRON[3746]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T04:25:01.135385+00:00 srv01 CRON[3746]: pam_unix(cron:session): session closed for user root
+2026-12-17T04:35:01.216893+00:00 srv01 CRON[3767]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T04:35:01.273570+00:00 srv01 CRON[3767]: pam_unix(cron:session): session closed for user root
+2026-12-17T04:45:01.334282+00:00 srv01 CRON[3779]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T04:45:01.398525+00:00 srv01 CRON[3779]: pam_unix(cron:session): session closed for user root
+2026-12-17T04:55:01.474138+00:00 srv01 CRON[3793]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T04:55:01.528850+00:00 srv01 CRON[3793]: pam_unix(cron:session): session closed for user root
+2026-12-17T05:05:01.598533+00:00 srv01 CRON[3805]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T05:05:01.659567+00:00 srv01 CRON[3805]: pam_unix(cron:session): session closed for user root
+2026-12-17T05:15:01.703464+00:00 srv01 CRON[3816]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T05:15:01.744624+00:00 srv01 CRON[3816]: pam_unix(cron:session): session closed for user root
+2026-12-17T05:17:01.774613+00:00 srv01 CRON[3821]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T05:17:01.808035+00:00 srv01 CRON[3821]: pam_unix(cron:session): session closed for user root
+2026-12-17T05:25:01.842223+00:00 srv01 CRON[3833]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T05:25:01.869253+00:00 srv01 CRON[3833]: pam_unix(cron:session): session closed for user root
+2026-12-17T05:35:01.987443+00:00 srv01 CRON[3844]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T05:35:02.033449+00:00 srv01 CRON[3844]: pam_unix(cron:session): session closed for user root
+2026-12-17T05:45:01.066551+00:00 srv01 CRON[3856]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T05:45:01.088848+00:00 srv01 CRON[3856]: pam_unix(cron:session): session closed for user root
+2026-12-17T05:55:01.156388+00:00 srv01 CRON[3870]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T05:55:01.203547+00:00 srv01 CRON[3870]: pam_unix(cron:session): session closed for user root
+2026-12-17T06:05:01.242508+00:00 srv01 CRON[3888]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T06:05:01.262926+00:00 srv01 CRON[3888]: pam_unix(cron:session): session closed for user root
+2026-12-17T06:46:30.169173+00:00 srv01 CRON[4007]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T06:46:30.309712+00:00 srv01 CRON[4007]: pam_unix(cron:session): session closed for user root
+2026-12-17T06:55:01.387194+00:00 srv01 CRON[4027]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T06:55:01.443137+00:00 srv01 CRON[4027]: pam_unix(cron:session): session closed for user root
+2026-12-17T07:05:01.656160+00:00 srv01 CRON[4040]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T07:05:01.807852+00:00 srv01 CRON[4040]: pam_unix(cron:session): session closed for user root
+2026-12-17T07:15:01.905340+00:00 srv01 CRON[4054]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T07:15:01.932861+00:00 srv01 CRON[4054]: pam_unix(cron:session): session closed for user root
+2026-12-17T07:17:01.969374+00:00 srv01 CRON[4061]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T07:17:02.020987+00:00 srv01 CRON[4061]: pam_unix(cron:session): session closed for user root
+2026-12-17T07:25:01.062163+00:00 srv01 CRON[4080]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T07:25:01.113293+00:00 srv01 CRON[4080]: pam_unix(cron:session): session closed for user root
+2026-12-17T07:35:01.298915+00:00 srv01 CRON[4104]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T07:35:01.501203+00:00 srv01 CRON[4104]: pam_unix(cron:session): session closed for user root
+2026-12-17T07:45:01.612954+00:00 srv01 CRON[4119]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T07:45:01.673951+00:00 srv01 CRON[4119]: pam_unix(cron:session): session closed for user root
+2026-12-17T07:55:01.844102+00:00 srv01 CRON[4131]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T07:55:01.952206+00:00 srv01 CRON[4131]: pam_unix(cron:session): session closed for user root
+2026-12-17T08:05:02.031080+00:00 srv01 CRON[4155]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T08:05:02.064934+00:00 srv01 CRON[4155]: pam_unix(cron:session): session closed for user root
+2026-12-17T08:15:01.346857+00:00 srv01 CRON[4200]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T08:15:01.383431+00:00 srv01 CRON[4200]: pam_unix(cron:session): session closed for user root
+2026-12-17T08:17:01.415747+00:00 srv01 CRON[4203]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T08:17:01.448310+00:00 srv01 CRON[4203]: pam_unix(cron:session): session closed for user root
+2026-12-17T08:25:01.513806+00:00 srv01 CRON[4214]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T08:25:01.569299+00:00 srv01 CRON[4214]: pam_unix(cron:session): session closed for user root
+2026-12-17T08:35:02.072866+00:00 srv01 CRON[4230]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T08:35:02.286746+00:00 srv01 CRON[4230]: pam_unix(cron:session): session closed for user root
+2026-12-17T08:45:01.347623+00:00 srv01 CRON[4241]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T08:45:01.383312+00:00 srv01 CRON[4241]: pam_unix(cron:session): session closed for user root
+2026-12-17T08:55:01.449039+00:00 srv01 CRON[4253]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T08:55:01.483342+00:00 srv01 CRON[4253]: pam_unix(cron:session): session closed for user root
+2026-12-17T09:05:23.003339+00:00 srv01 CRON[4268]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T09:05:23.037826+00:00 srv01 CRON[4268]: pam_unix(cron:session): session closed for user root
+2026-12-17T09:10:48.341475+00:00 srv01 sshd[4278]: Received disconnect from 192.168.64.128 port 37830:11: Bye Bye [preauth]
+2026-12-17T09:10:48.351704+00:00 srv01 sshd[4278]: Disconnected from authenticating user root 192.168.64.128 port 37830 [preauth]
+2026-12-17T09:10:48.966211+00:00 srv01 sshd[4280]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:10:49.012657+00:00 srv01 sshd[4281]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:10:49.020576+00:00 srv01 sshd[4282]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:10:49.061579+00:00 srv01 sshd[4283]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:10:51.085634+00:00 srv01 sshd[4281]: Failed password for root from 192.168.64.128 port 42170 ssh2
+2026-12-17T09:10:51.097520+00:00 srv01 sshd[4282]: Failed password for root from 192.168.64.128 port 42172 ssh2
+2026-12-17T09:10:51.126593+00:00 srv01 sshd[4283]: Failed password for root from 192.168.64.128 port 42182 ssh2
+2026-12-17T09:10:51.229787+00:00 srv01 sshd[4280]: Failed password for root from 192.168.64.128 port 42168 ssh2
+2026-12-17T09:10:55.328579+00:00 srv01 sshd[4280]: Failed password for root from 192.168.64.128 port 42168 ssh2
+2026-12-17T09:10:55.388285+00:00 srv01 sshd[4282]: Failed password for root from 192.168.64.128 port 42172 ssh2
+2026-12-17T09:10:55.448859+00:00 srv01 sshd[4283]: Failed password for root from 192.168.64.128 port 42182 ssh2
+2026-12-17T09:10:55.457709+00:00 srv01 sshd[4281]: Failed password for root from 192.168.64.128 port 42170 ssh2
+2026-12-17T09:10:57.168242+00:00 srv01 sshd[4280]: Connection closed by authenticating user root 192.168.64.128 port 42168 [preauth]
+2026-12-17T09:10:57.200298+00:00 srv01 sshd[4280]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:10:57.239827+00:00 srv01 sshd[4282]: Connection closed by authenticating user root 192.168.64.128 port 42172 [preauth]
+2026-12-17T09:10:57.285774+00:00 srv01 sshd[4282]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:10:57.303609+00:00 srv01 sshd[4281]: Connection closed by authenticating user root 192.168.64.128 port 42170 [preauth]
+2026-12-17T09:10:57.308523+00:00 srv01 sshd[4283]: Connection closed by authenticating user root 192.168.64.128 port 42182 [preauth]
+2026-12-17T09:10:57.311853+00:00 srv01 sshd[4281]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:10:57.313796+00:00 srv01 sshd[4283]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:12:12.608458+00:00 srv01 sshd[4295]: Received disconnect from 192.168.64.128 port 38452:11: Bye Bye [preauth]
+2026-12-17T09:12:12.612301+00:00 srv01 sshd[4295]: Disconnected from authenticating user root 192.168.64.128 port 38452 [preauth]
+2026-12-17T09:12:13.199660+00:00 srv01 sshd[4297]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:12:13.240315+00:00 srv01 sshd[4300]: Invalid user user from 192.168.64.128 port 38484
+2026-12-17T09:12:13.262841+00:00 srv01 sshd[4298]: Invalid user admin from 192.168.64.128 port 38468
+2026-12-17T09:12:13.288146+00:00 srv01 sshd[4298]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:12:13.296379+00:00 srv01 sshd[4298]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:12:13.341487+00:00 srv01 sshd[4299]: Invalid user ubuntu from 192.168.64.128 port 38482
+2026-12-17T09:12:13.353260+00:00 srv01 sshd[4300]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:12:13.355869+00:00 srv01 sshd[4300]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:12:13.373855+00:00 srv01 sshd[4299]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:12:13.377719+00:00 srv01 sshd[4299]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:12:15.133328+00:00 srv01 sshd[4297]: Failed password for root from 192.168.64.128 port 38464 ssh2
+2026-12-17T09:12:15.210543+00:00 srv01 sshd[4297]: Received disconnect from 192.168.64.128 port 38464:11: Bye Bye [preauth]
+2026-12-17T09:12:15.215082+00:00 srv01 sshd[4297]: Disconnected from authenticating user root 192.168.64.128 port 38464 [preauth]
+2026-12-17T09:12:15.227555+00:00 srv01 sshd[4298]: Failed password for invalid user admin from 192.168.64.128 port 38468 ssh2
+2026-12-17T09:12:15.292729+00:00 srv01 sshd[4300]: Failed password for invalid user user from 192.168.64.128 port 38484 ssh2
+2026-12-17T09:12:15.305616+00:00 srv01 sshd[4299]: Failed password for invalid user ubuntu from 192.168.64.128 port 38482 ssh2
+2026-12-17T09:12:15.389803+00:00 srv01 sshd[4306]: Invalid user oracle from 192.168.64.128 port 38488
+2026-12-17T09:12:15.447489+00:00 srv01 sshd[4306]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:12:15.448546+00:00 srv01 sshd[4306]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:12:15.531856+00:00 srv01 sshd[4298]: Received disconnect from 192.168.64.128 port 38468:11: Bye Bye [preauth]
+2026-12-17T09:12:15.537390+00:00 srv01 sshd[4298]: Disconnected from invalid user admin 192.168.64.128 port 38468 [preauth]
+2026-12-17T09:12:15.575424+00:00 srv01 sshd[4299]: Connection closed by invalid user ubuntu 192.168.64.128 port 38482 [preauth]
+2026-12-17T09:12:15.935445+00:00 srv01 sshd[4300]: Connection closed by invalid user user 192.168.64.128 port 38484 [preauth]
+2026-12-17T09:12:16.638522+00:00 srv01 sshd[4308]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:12:17.007515+00:00 srv01 sshd[4306]: Failed password for invalid user oracle from 192.168.64.128 port 38488 ssh2
+2026-12-17T09:12:17.101648+00:00 srv01 sshd[4306]: Connection closed by invalid user oracle 192.168.64.128 port 38488 [preauth]
+2026-12-17T09:12:18.174222+00:00 srv01 sshd[4308]: Failed password for victime from 192.168.64.128 port 38496 ssh2
+2026-12-17T09:12:18.236216+00:00 srv01 sshd[4308]: Connection closed by authenticating user victime 192.168.64.128 port 38496 [preauth]
+2026-12-17T09:13:34.451651+00:00 srv01 sshd[4310]: Received disconnect from 192.168.64.128 port 34364:11: Bye Bye [preauth]
+2026-12-17T09:13:34.458526+00:00 srv01 sshd[4310]: Disconnected from authenticating user victime 192.168.64.128 port 34364 [preauth]
+2026-12-17T09:13:36.761466+00:00 srv01 sshd[4312]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:13:36.839154+00:00 srv01 sshd[4314]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:13:36.933574+00:00 srv01 sshd[4315]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:13:36.937524+00:00 srv01 sshd[4313]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:13:38.837367+00:00 srv01 sshd[4312]: Failed password for victime from 192.168.64.128 port 34376 ssh2
+2026-12-17T09:13:38.909689+00:00 srv01 sshd[4314]: Failed password for victime from 192.168.64.128 port 34386 ssh2
+2026-12-17T09:13:38.999802+00:00 srv01 sshd[4315]: Failed password for victime from 192.168.64.128 port 34400 ssh2
+2026-12-17T09:13:39.019432+00:00 srv01 sshd[4313]: Failed password for victime from 192.168.64.128 port 34382 ssh2
+2026-12-17T09:13:40.547586+00:00 srv01 sshd[4315]: Accepted password for victime from 192.168.64.128 port 34400 ssh2
+2026-12-17T09:13:40.621845+00:00 srv01 sshd[4315]: pam_unix(sshd:session): session opened for user victime(uid=1001) by victime(uid=0)
+2026-12-17T09:13:41.135716+00:00 srv01 systemd-logind[828]: New session 125 of user victime.
+2026-12-17T09:13:41.488563+00:00 srv01 (systemd): pam_unix(systemd-user:session): session opened for user victime(uid=1001) by victime(uid=0)
+2026-12-17T09:13:42.602904+00:00 srv01 sshd[4313]: Failed password for victime from 192.168.64.128 port 34382 ssh2
+2026-12-17T09:13:42.687900+00:00 srv01 sshd[4314]: Failed password for victime from 192.168.64.128 port 34386 ssh2
+2026-12-17T09:13:42.730667+00:00 srv01 sshd[4312]: Failed password for victime from 192.168.64.128 port 34376 ssh2
+2026-12-17T09:13:43.850133+00:00 srv01 sshd[4312]: Connection closed by authenticating user victime 192.168.64.128 port 34376 [preauth]
+2026-12-17T09:13:43.853532+00:00 srv01 sshd[4312]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:13:43.908669+00:00 srv01 sshd[4314]: Connection closed by authenticating user victime 192.168.64.128 port 34386 [preauth]
+2026-12-17T09:13:43.912878+00:00 srv01 sshd[4314]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:13:43.950297+00:00 srv01 sshd[4313]: Connection closed by authenticating user victime 192.168.64.128 port 34382 [preauth]
+2026-12-17T09:13:43.958586+00:00 srv01 sshd[4313]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:13:51.021454+00:00 srv01 sshd[4315]: pam_unix(sshd:session): session closed for user victime
+2026-12-17T09:13:51.090820+00:00 srv01 systemd-logind[828]: Session 125 logged out. Waiting for processes to exit.
+2026-12-17T09:14:17.848601+00:00 srv01 systemd-logind[828]: Removed session 125.
+2026-12-17T09:14:28.665874+00:00 srv01 (sd-pam): pam_unix(systemd-user:session): session closed for user victime
+2026-12-17T09:15:01.157280+00:00 srv01 CRON[4479]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T09:15:01.196495+00:00 srv01 CRON[4479]: pam_unix(cron:session): session closed for user root
+2026-12-17T09:17:01.458270+00:00 srv01 CRON[4483]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T09:17:01.507522+00:00 srv01 CRON[4483]: pam_unix(cron:session): session closed for user root
+2026-12-17T09:25:01.596399+00:00 srv01 CRON[4497]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T09:25:01.631286+00:00 srv01 CRON[4497]: pam_unix(cron:session): session closed for user root
+2026-12-17T09:36:05.733871+00:00 srv01 CRON[4572]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T09:36:05.856796+00:00 srv01 CRON[4572]: pam_unix(cron:session): session closed for user root
+2026-12-17T09:38:38.554916+00:00 srv01 sshd[4580]: Received disconnect from 192.168.64.128 port 42046:11: Bye Bye [preauth]
+2026-12-17T09:38:38.564362+00:00 srv01 sshd[4580]: Disconnected from authenticating user root 192.168.64.128 port 42046 [preauth]
+2026-12-17T09:38:39.108556+00:00 srv01 sshd[4583]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:38:39.149812+00:00 srv01 sshd[4582]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:38:39.166186+00:00 srv01 sshd[4585]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:38:39.171452+00:00 srv01 sshd[4584]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:38:41.441232+00:00 srv01 sshd[4583]: Failed password for root from 192.168.64.128 port 42064 ssh2
+2026-12-17T09:38:41.478588+00:00 srv01 sshd[4582]: Failed password for root from 192.168.64.128 port 42054 ssh2
+2026-12-17T09:38:41.497688+00:00 srv01 sshd[4585]: Failed password for root from 192.168.64.128 port 42078 ssh2
+2026-12-17T09:38:41.501707+00:00 srv01 sshd[4584]: Failed password for root from 192.168.64.128 port 42066 ssh2
+2026-12-17T09:38:45.044202+00:00 srv01 sshd[4583]: Failed password for root from 192.168.64.128 port 42064 ssh2
+2026-12-17T09:38:45.067432+00:00 srv01 sshd[4582]: Failed password for root from 192.168.64.128 port 42054 ssh2
+2026-12-17T09:38:45.087852+00:00 srv01 sshd[4584]: Failed password for root from 192.168.64.128 port 42066 ssh2
+2026-12-17T09:38:45.096512+00:00 srv01 sshd[4585]: Failed password for root from 192.168.64.128 port 42078 ssh2
+2026-12-17T09:38:45.205849+00:00 srv01 sshd[4583]: Received disconnect from 192.168.64.128 port 42064:11: Bye Bye [preauth]
+2026-12-17T09:38:45.209539+00:00 srv01 sshd[4583]: Disconnected from authenticating user root 192.168.64.128 port 42064 [preauth]
+2026-12-17T09:38:45.225603+00:00 srv01 sshd[4583]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:38:45.237717+00:00 srv01 sshd[4582]: Received disconnect from 192.168.64.128 port 42054:11: Bye Bye [preauth]
+2026-12-17T09:38:45.241426+00:00 srv01 sshd[4582]: Disconnected from authenticating user root 192.168.64.128 port 42054 [preauth]
+2026-12-17T09:38:45.260478+00:00 srv01 sshd[4582]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:38:45.268606+00:00 srv01 sshd[4584]: Received disconnect from 192.168.64.128 port 42066:11: Bye Bye [preauth]
+2026-12-17T09:38:45.299819+00:00 srv01 sshd[4585]: Received disconnect from 192.168.64.128 port 42078:11: Bye Bye [preauth]
+2026-12-17T09:38:45.300804+00:00 srv01 sshd[4585]: Disconnected from authenticating user root 192.168.64.128 port 42078 [preauth]
+2026-12-17T09:38:45.301632+00:00 srv01 sshd[4585]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:38:45.304763+00:00 srv01 sshd[4584]: Disconnected from authenticating user root 192.168.64.128 port 42066 [preauth]
+2026-12-17T09:38:45.308777+00:00 srv01 sshd[4584]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:38:45.529217+00:00 srv01 sshd[4590]: Invalid user admin from 192.168.64.128 port 35236
+2026-12-17T09:38:45.551222+00:00 srv01 sshd[4591]: Invalid user admin from 192.168.64.128 port 35246
+2026-12-17T09:38:45.565549+00:00 srv01 sshd[4593]: Invalid user admin from 192.168.64.128 port 35272
+2026-12-17T09:38:45.582774+00:00 srv01 sshd[4592]: Invalid user admin from 192.168.64.128 port 35260
+2026-12-17T09:38:45.604725+00:00 srv01 sshd[4591]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:45.607225+00:00 srv01 sshd[4591]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:45.615871+00:00 srv01 sshd[4590]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:45.617404+00:00 srv01 sshd[4590]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:45.620170+00:00 srv01 sshd[4593]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:45.620823+00:00 srv01 sshd[4593]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:45.634787+00:00 srv01 sshd[4592]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:45.635545+00:00 srv01 sshd[4592]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:47.428607+00:00 srv01 sshd[4591]: Failed password for invalid user admin from 192.168.64.128 port 35246 ssh2
+2026-12-17T09:38:47.435309+00:00 srv01 sshd[4590]: Failed password for invalid user admin from 192.168.64.128 port 35236 ssh2
+2026-12-17T09:38:47.442316+00:00 srv01 sshd[4593]: Failed password for invalid user admin from 192.168.64.128 port 35272 ssh2
+2026-12-17T09:38:47.455315+00:00 srv01 sshd[4592]: Failed password for invalid user admin from 192.168.64.128 port 35260 ssh2
+2026-12-17T09:38:47.775122+00:00 srv01 sshd[4590]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:47.790723+00:00 srv01 sshd[4591]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:47.799293+00:00 srv01 sshd[4593]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:47.828228+00:00 srv01 sshd[4592]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:49.867101+00:00 srv01 sshd[4590]: Failed password for invalid user admin from 192.168.64.128 port 35236 ssh2
+2026-12-17T09:38:49.885500+00:00 srv01 sshd[4591]: Failed password for invalid user admin from 192.168.64.128 port 35246 ssh2
+2026-12-17T09:38:49.891446+00:00 srv01 sshd[4593]: Failed password for invalid user admin from 192.168.64.128 port 35272 ssh2
+2026-12-17T09:38:49.921812+00:00 srv01 sshd[4592]: Failed password for invalid user admin from 192.168.64.128 port 35260 ssh2
+2026-12-17T09:38:49.980438+00:00 srv01 sshd[4590]: Received disconnect from 192.168.64.128 port 35236:11: Bye Bye [preauth]
+2026-12-17T09:38:49.981400+00:00 srv01 sshd[4590]: Disconnected from invalid user admin 192.168.64.128 port 35236 [preauth]
+2026-12-17T09:38:49.985634+00:00 srv01 sshd[4590]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:49.997052+00:00 srv01 sshd[4591]: Received disconnect from 192.168.64.128 port 35246:11: Bye Bye [preauth]
+2026-12-17T09:38:50.001433+00:00 srv01 sshd[4591]: Disconnected from invalid user admin 192.168.64.128 port 35246 [preauth]
+2026-12-17T09:38:50.002378+00:00 srv01 sshd[4591]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:50.013907+00:00 srv01 sshd[4593]: Received disconnect from 192.168.64.128 port 35272:11: Bye Bye [preauth]
+2026-12-17T09:38:50.015352+00:00 srv01 sshd[4593]: Disconnected from invalid user admin 192.168.64.128 port 35272 [preauth]
+2026-12-17T09:38:50.018698+00:00 srv01 sshd[4593]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:50.045258+00:00 srv01 sshd[4592]: Received disconnect from 192.168.64.128 port 35260:11: Bye Bye [preauth]
+2026-12-17T09:38:50.046740+00:00 srv01 sshd[4592]: Disconnected from invalid user admin 192.168.64.128 port 35260 [preauth]
+2026-12-17T09:38:50.047508+00:00 srv01 sshd[4592]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:50.186480+00:00 srv01 sshd[4599]: Invalid user ubuntu from 192.168.64.128 port 35300
+2026-12-17T09:38:50.221545+00:00 srv01 sshd[4598]: Invalid user ubuntu from 192.168.64.128 port 35288
+2026-12-17T09:38:50.225371+00:00 srv01 sshd[4599]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:50.226096+00:00 srv01 sshd[4599]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:50.244746+00:00 srv01 sshd[4600]: Invalid user ubuntu from 192.168.64.128 port 35302
+2026-12-17T09:38:50.275219+00:00 srv01 sshd[4600]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:50.275783+00:00 srv01 sshd[4598]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:50.277867+00:00 srv01 sshd[4600]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:50.279529+00:00 srv01 sshd[4598]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:50.292535+00:00 srv01 sshd[4601]: Invalid user ubuntu from 192.168.64.128 port 35312
+2026-12-17T09:38:50.324782+00:00 srv01 sshd[4601]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:50.327520+00:00 srv01 sshd[4601]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:52.402979+00:00 srv01 sshd[4599]: Failed password for invalid user ubuntu from 192.168.64.128 port 35300 ssh2
+2026-12-17T09:38:52.453866+00:00 srv01 sshd[4600]: Failed password for invalid user ubuntu from 192.168.64.128 port 35302 ssh2
+2026-12-17T09:38:52.460266+00:00 srv01 sshd[4598]: Failed password for invalid user ubuntu from 192.168.64.128 port 35288 ssh2
+2026-12-17T09:38:52.493238+00:00 srv01 sshd[4601]: Failed password for invalid user ubuntu from 192.168.64.128 port 35312 ssh2
+2026-12-17T09:38:54.542228+00:00 srv01 sshd[4599]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:54.571618+00:00 srv01 sshd[4598]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:54.597386+00:00 srv01 sshd[4600]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:54.639859+00:00 srv01 sshd[4601]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:56.261775+00:00 srv01 sshd[4599]: Failed password for invalid user ubuntu from 192.168.64.128 port 35300 ssh2
+2026-12-17T09:38:56.291074+00:00 srv01 sshd[4598]: Failed password for invalid user ubuntu from 192.168.64.128 port 35288 ssh2
+2026-12-17T09:38:56.317326+00:00 srv01 sshd[4600]: Failed password for invalid user ubuntu from 192.168.64.128 port 35302 ssh2
+2026-12-17T09:38:56.359709+00:00 srv01 sshd[4601]: Failed password for invalid user ubuntu from 192.168.64.128 port 35312 ssh2
+2026-12-17T09:38:56.703159+00:00 srv01 sshd[4599]: Received disconnect from 192.168.64.128 port 35300:11: Bye Bye [preauth]
+2026-12-17T09:38:56.703833+00:00 srv01 sshd[4599]: Disconnected from invalid user ubuntu 192.168.64.128 port 35300 [preauth]
+2026-12-17T09:38:56.705422+00:00 srv01 sshd[4599]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:56.755467+00:00 srv01 sshd[4600]: Received disconnect from 192.168.64.128 port 35302:11: Bye Bye [preauth]
+2026-12-17T09:38:56.756353+00:00 srv01 sshd[4600]: Disconnected from invalid user ubuntu 192.168.64.128 port 35302 [preauth]
+2026-12-17T09:38:56.758528+00:00 srv01 sshd[4600]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:56.784649+00:00 srv01 sshd[4598]: Received disconnect from 192.168.64.128 port 35288:11: Bye Bye [preauth]
+2026-12-17T09:38:56.787612+00:00 srv01 sshd[4598]: Disconnected from invalid user ubuntu 192.168.64.128 port 35288 [preauth]
+2026-12-17T09:38:56.791406+00:00 srv01 sshd[4598]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:56.803819+00:00 srv01 sshd[4601]: Received disconnect from 192.168.64.128 port 35312:11: Bye Bye [preauth]
+2026-12-17T09:38:56.805604+00:00 srv01 sshd[4601]: Disconnected from invalid user ubuntu 192.168.64.128 port 35312 [preauth]
+2026-12-17T09:38:56.809316+00:00 srv01 sshd[4601]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:56.886639+00:00 srv01 sshd[4606]: Invalid user user from 192.168.64.128 port 49660
+2026-12-17T09:38:56.950556+00:00 srv01 sshd[4606]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:56.951436+00:00 srv01 sshd[4606]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:56.969828+00:00 srv01 sshd[4607]: Invalid user user from 192.168.64.128 port 49670
+2026-12-17T09:38:56.997731+00:00 srv01 sshd[4607]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:56.999714+00:00 srv01 sshd[4607]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:57.047411+00:00 srv01 sshd[4609]: Invalid user user from 192.168.64.128 port 49684
+2026-12-17T09:38:57.054557+00:00 srv01 sshd[4610]: Invalid user user from 192.168.64.128 port 49694
+2026-12-17T09:38:57.078388+00:00 srv01 sshd[4609]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:57.079240+00:00 srv01 sshd[4609]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:57.089791+00:00 srv01 sshd[4610]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:57.091880+00:00 srv01 sshd[4610]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:38:58.613232+00:00 srv01 sshd[4606]: Failed password for invalid user user from 192.168.64.128 port 49660 ssh2
+2026-12-17T09:38:58.662867+00:00 srv01 sshd[4607]: Failed password for invalid user user from 192.168.64.128 port 49670 ssh2
+2026-12-17T09:38:59.212737+00:00 srv01 sshd[4609]: Failed password for invalid user user from 192.168.64.128 port 49684 ssh2
+2026-12-17T09:38:59.223724+00:00 srv01 sshd[4610]: Failed password for invalid user user from 192.168.64.128 port 49694 ssh2
+2026-12-17T09:38:59.534923+00:00 srv01 sshd[4606]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:59.615553+00:00 srv01 sshd[4607]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:59.676515+00:00 srv01 sshd[4609]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:38:59.685134+00:00 srv01 sshd[4610]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:39:01.607615+00:00 srv01 sshd[4606]: Failed password for invalid user user from 192.168.64.128 port 49660 ssh2
+2026-12-17T09:39:01.687459+00:00 srv01 sshd[4607]: Failed password for invalid user user from 192.168.64.128 port 49670 ssh2
+2026-12-17T09:39:01.750432+00:00 srv01 sshd[4609]: Failed password for invalid user user from 192.168.64.128 port 49684 ssh2
+2026-12-17T09:39:01.763741+00:00 srv01 sshd[4610]: Failed password for invalid user user from 192.168.64.128 port 49694 ssh2
+2026-12-17T09:39:02.142548+00:00 srv01 sshd[4606]: Received disconnect from 192.168.64.128 port 49660:11: Bye Bye [preauth]
+2026-12-17T09:39:02.143844+00:00 srv01 sshd[4606]: Disconnected from invalid user user 192.168.64.128 port 49660 [preauth]
+2026-12-17T09:39:02.150095+00:00 srv01 sshd[4606]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:02.218864+00:00 srv01 sshd[4607]: Received disconnect from 192.168.64.128 port 49670:11: Bye Bye [preauth]
+2026-12-17T09:39:02.222248+00:00 srv01 sshd[4607]: Disconnected from invalid user user 192.168.64.128 port 49670 [preauth]
+2026-12-17T09:39:02.227489+00:00 srv01 sshd[4607]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:02.285614+00:00 srv01 sshd[4609]: Received disconnect from 192.168.64.128 port 49684:11: Bye Bye [preauth]
+2026-12-17T09:39:02.289620+00:00 srv01 sshd[4609]: Disconnected from invalid user user 192.168.64.128 port 49684 [preauth]
+2026-12-17T09:39:02.294604+00:00 srv01 sshd[4609]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:02.330829+00:00 srv01 sshd[4610]: Received disconnect from 192.168.64.128 port 49694:11: Bye Bye [preauth]
+2026-12-17T09:39:02.334104+00:00 srv01 sshd[4610]: Disconnected from invalid user user 192.168.64.128 port 49694 [preauth]
+2026-12-17T09:39:02.347845+00:00 srv01 sshd[4610]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:02.354590+00:00 srv01 sshd[4614]: Invalid user oracle from 192.168.64.128 port 59688
+2026-12-17T09:39:02.440888+00:00 srv01 sshd[4616]: Invalid user oracle from 192.168.64.128 port 59702
+2026-12-17T09:39:02.443644+00:00 srv01 sshd[4614]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:39:02.445169+00:00 srv01 sshd[4614]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:02.508669+00:00 srv01 sshd[4616]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:39:02.509756+00:00 srv01 sshd[4616]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:02.565538+00:00 srv01 sshd[4617]: Invalid user oracle from 192.168.64.128 port 59718
+2026-12-17T09:39:02.580700+00:00 srv01 sshd[4619]: Invalid user oracle from 192.168.64.128 port 59734
+2026-12-17T09:39:02.598459+00:00 srv01 sshd[4617]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:39:02.599157+00:00 srv01 sshd[4617]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:02.623180+00:00 srv01 sshd[4619]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:39:02.624550+00:00 srv01 sshd[4619]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:04.598917+00:00 srv01 sshd[4614]: Failed password for invalid user oracle from 192.168.64.128 port 59688 ssh2
+2026-12-17T09:39:04.663588+00:00 srv01 sshd[4616]: Failed password for invalid user oracle from 192.168.64.128 port 59702 ssh2
+2026-12-17T09:39:04.754791+00:00 srv01 sshd[4617]: Failed password for invalid user oracle from 192.168.64.128 port 59718 ssh2
+2026-12-17T09:39:04.782596+00:00 srv01 sshd[4619]: Failed password for invalid user oracle from 192.168.64.128 port 59734 ssh2
+2026-12-17T09:39:05.774315+00:00 srv01 sshd[4614]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:39:05.847208+00:00 srv01 sshd[4616]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:39:05.970555+00:00 srv01 sshd[4617]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:39:06.008421+00:00 srv01 sshd[4619]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:39:07.671200+00:00 srv01 sshd[4614]: Failed password for invalid user oracle from 192.168.64.128 port 59688 ssh2
+2026-12-17T09:39:07.743593+00:00 srv01 sshd[4616]: Failed password for invalid user oracle from 192.168.64.128 port 59702 ssh2
+2026-12-17T09:39:07.865870+00:00 srv01 sshd[4617]: Failed password for invalid user oracle from 192.168.64.128 port 59718 ssh2
+2026-12-17T09:39:07.903534+00:00 srv01 sshd[4619]: Failed password for invalid user oracle from 192.168.64.128 port 59734 ssh2
+2026-12-17T09:39:09.155770+00:00 srv01 sshd[4614]: Received disconnect from 192.168.64.128 port 59688:11: Bye Bye [preauth]
+2026-12-17T09:39:09.159753+00:00 srv01 sshd[4614]: Disconnected from invalid user oracle 192.168.64.128 port 59688 [preauth]
+2026-12-17T09:39:09.161851+00:00 srv01 sshd[4614]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:09.238173+00:00 srv01 sshd[4616]: Received disconnect from 192.168.64.128 port 59702:11: Bye Bye [preauth]
+2026-12-17T09:39:09.238735+00:00 srv01 sshd[4616]: Disconnected from invalid user oracle 192.168.64.128 port 59702 [preauth]
+2026-12-17T09:39:09.243767+00:00 srv01 sshd[4616]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:09.354716+00:00 srv01 sshd[4617]: Received disconnect from 192.168.64.128 port 59718:11: Bye Bye [preauth]
+2026-12-17T09:39:09.360874+00:00 srv01 sshd[4617]: Disconnected from invalid user oracle 192.168.64.128 port 59718 [preauth]
+2026-12-17T09:39:09.361881+00:00 srv01 sshd[4617]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:09.387241+00:00 srv01 sshd[4619]: Received disconnect from 192.168.64.128 port 59734:11: Bye Bye [preauth]
+2026-12-17T09:39:09.389735+00:00 srv01 sshd[4619]: Disconnected from invalid user oracle 192.168.64.128 port 59734 [preauth]
+2026-12-17T09:39:09.390466+00:00 srv01 sshd[4619]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:39:10.366842+00:00 srv01 sshd[4622]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:39:10.409880+00:00 srv01 sshd[4624]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:39:10.504549+00:00 srv01 sshd[4626]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:39:10.584368+00:00 srv01 sshd[4627]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:39:12.482704+00:00 srv01 sshd[4622]: Failed password for victime from 192.168.64.128 port 59744 ssh2
+2026-12-17T09:39:12.521609+00:00 srv01 sshd[4624]: Failed password for victime from 192.168.64.128 port 59758 ssh2
+2026-12-17T09:39:12.612759+00:00 srv01 sshd[4626]: Failed password for victime from 192.168.64.128 port 59770 ssh2
+2026-12-17T09:39:12.696918+00:00 srv01 sshd[4627]: Failed password for victime from 192.168.64.128 port 59786 ssh2
+2026-12-17T09:39:14.633628+00:00 srv01 sshd[4626]: Accepted password for victime from 192.168.64.128 port 59770 ssh2
+2026-12-17T09:39:14.648554+00:00 srv01 sshd[4626]: pam_unix(sshd:session): session opened for user victime(uid=1001) by victime(uid=0)
+2026-12-17T09:39:14.806906+00:00 srv01 systemd-logind[828]: New session 131 of user victime.
+2026-12-17T09:39:15.082359+00:00 srv01 (systemd): pam_unix(systemd-user:session): session opened for user victime(uid=1001) by victime(uid=0)
+2026-12-17T09:39:16.247707+00:00 srv01 sshd[4622]: Failed password for victime from 192.168.64.128 port 59744 ssh2
+2026-12-17T09:39:16.260893+00:00 srv01 sshd[4624]: Failed password for victime from 192.168.64.128 port 59758 ssh2
+2026-12-17T09:39:16.672542+00:00 srv01 sshd[4627]: Failed password for victime from 192.168.64.128 port 59786 ssh2
+2026-12-17T09:39:18.297531+00:00 srv01 sshd[4622]: Connection closed by authenticating user victime 192.168.64.128 port 59744 [preauth]
+2026-12-17T09:39:18.308431+00:00 srv01 sshd[4622]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:39:18.388206+00:00 srv01 sshd[4624]: Connection closed by authenticating user victime 192.168.64.128 port 59758 [preauth]
+2026-12-17T09:39:18.388863+00:00 srv01 sshd[4624]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:39:18.627760+00:00 srv01 sshd[4627]: Connection closed by authenticating user victime 192.168.64.128 port 59786 [preauth]
+2026-12-17T09:39:18.628835+00:00 srv01 sshd[4627]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:39:18.742147+00:00 srv01 sshd[4626]: pam_unix(sshd:session): session closed for user victime
+2026-12-17T09:39:18.785216+00:00 srv01 systemd-logind[828]: Session 131 logged out. Waiting for processes to exit.
+2026-12-17T09:39:18.797752+00:00 srv01 systemd-logind[828]: Removed session 131.
+2026-12-17T09:39:29.304271+00:00 srv01 (sd-pam): pam_unix(systemd-user:session): session closed for user victime
+2026-12-17T09:39:52.801337+00:00 srv01 sshd[4712]: Received disconnect from 192.168.64.128 port 43644:11: Bye Bye [preauth]
+2026-12-17T09:39:52.805292+00:00 srv01 sshd[4712]: Disconnected from authenticating user root 192.168.64.128 port 43644 [preauth]
+2026-12-17T09:39:53.271185+00:00 srv01 sshd[4714]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:39:53.300571+00:00 srv01 sshd[4715]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:39:53.306667+00:00 srv01 sshd[4717]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:39:53.321166+00:00 srv01 sshd[4716]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:39:54.757856+00:00 srv01 sshd[4714]: Failed password for root from 192.168.64.128 port 43652 ssh2
+2026-12-17T09:39:54.785522+00:00 srv01 sshd[4715]: Failed password for root from 192.168.64.128 port 43654 ssh2
+2026-12-17T09:39:54.789534+00:00 srv01 sshd[4717]: Failed password for root from 192.168.64.128 port 43670 ssh2
+2026-12-17T09:39:54.805538+00:00 srv01 sshd[4716]: Failed password for root from 192.168.64.128 port 43660 ssh2
+2026-12-17T09:39:57.384290+00:00 srv01 sshd[4714]: Failed password for root from 192.168.64.128 port 43652 ssh2
+2026-12-17T09:39:57.392710+00:00 srv01 sshd[4717]: Failed password for root from 192.168.64.128 port 43670 ssh2
+2026-12-17T09:39:57.411588+00:00 srv01 sshd[4715]: Failed password for root from 192.168.64.128 port 43654 ssh2
+2026-12-17T09:39:57.435651+00:00 srv01 sshd[4716]: Failed password for root from 192.168.64.128 port 43660 ssh2
+2026-12-17T09:39:59.386626+00:00 srv01 sshd[4714]: Connection closed by authenticating user root 192.168.64.128 port 43652 [preauth]
+2026-12-17T09:39:59.400294+00:00 srv01 sshd[4714]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:39:59.408611+00:00 srv01 sshd[4717]: Connection closed by authenticating user root 192.168.64.128 port 43670 [preauth]
+2026-12-17T09:39:59.410871+00:00 srv01 sshd[4717]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:39:59.438738+00:00 srv01 sshd[4715]: Connection closed by authenticating user root 192.168.64.128 port 43654 [preauth]
+2026-12-17T09:39:59.442708+00:00 srv01 sshd[4715]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:39:59.446227+00:00 srv01 sshd[4716]: Connection closed by authenticating user root 192.168.64.128 port 43660 [preauth]
+2026-12-17T09:39:59.447303+00:00 srv01 sshd[4716]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:41:46.759713+00:00 srv01 sshd[4836]: Received disconnect from 192.168.64.128 port 54826:11: Bye Bye [preauth]
+2026-12-17T09:41:46.762934+00:00 srv01 sshd[4836]: Disconnected from authenticating user root 192.168.64.128 port 54826 [preauth]
+2026-12-17T09:41:47.494166+00:00 srv01 sshd[4838]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:41:47.501783+00:00 srv01 sshd[4839]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:41:47.533142+00:00 srv01 sshd[4841]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:41:47.540897+00:00 srv01 sshd[4840]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:41:49.629628+00:00 srv01 sshd[4838]: Failed password for root from 192.168.64.128 port 54836 ssh2
+2026-12-17T09:41:49.637609+00:00 srv01 sshd[4839]: Failed password for root from 192.168.64.128 port 54852 ssh2
+2026-12-17T09:41:49.673507+00:00 srv01 sshd[4841]: Failed password for root from 192.168.64.128 port 54868 ssh2
+2026-12-17T09:41:49.687288+00:00 srv01 sshd[4840]: Failed password for root from 192.168.64.128 port 54866 ssh2
+2026-12-17T09:41:53.862756+00:00 srv01 sshd[4839]: Failed password for root from 192.168.64.128 port 54852 ssh2
+2026-12-17T09:41:53.866324+00:00 srv01 sshd[4838]: Failed password for root from 192.168.64.128 port 54836 ssh2
+2026-12-17T09:41:53.899322+00:00 srv01 sshd[4840]: Failed password for root from 192.168.64.128 port 54866 ssh2
+2026-12-17T09:41:53.914504+00:00 srv01 sshd[4841]: Failed password for root from 192.168.64.128 port 54868 ssh2
+2026-12-17T09:41:55.588821+00:00 srv01 sshd[4839]: Received disconnect from 192.168.64.128 port 54852:11: Bye Bye [preauth]
+2026-12-17T09:41:55.592657+00:00 srv01 sshd[4839]: Disconnected from authenticating user root 192.168.64.128 port 54852 [preauth]
+2026-12-17T09:41:55.601564+00:00 srv01 sshd[4839]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:41:55.602831+00:00 srv01 sshd[4838]: Received disconnect from 192.168.64.128 port 54836:11: Bye Bye [preauth]
+2026-12-17T09:41:55.603426+00:00 srv01 sshd[4838]: Disconnected from authenticating user root 192.168.64.128 port 54836 [preauth]
+2026-12-17T09:41:55.603920+00:00 srv01 sshd[4838]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:41:55.661755+00:00 srv01 sshd[4841]: Received disconnect from 192.168.64.128 port 54868:11: Bye Bye [preauth]
+2026-12-17T09:41:55.662580+00:00 srv01 sshd[4841]: Disconnected from authenticating user root 192.168.64.128 port 54868 [preauth]
+2026-12-17T09:41:55.668721+00:00 srv01 sshd[4841]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:41:55.673595+00:00 srv01 sshd[4840]: Received disconnect from 192.168.64.128 port 54866:11: Bye Bye [preauth]
+2026-12-17T09:41:55.674319+00:00 srv01 sshd[4840]: Disconnected from authenticating user root 192.168.64.128 port 54866 [preauth]
+2026-12-17T09:41:55.679390+00:00 srv01 sshd[4840]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=root
+2026-12-17T09:41:55.978850+00:00 srv01 sshd[4846]: Invalid user admin from 192.168.64.128 port 51724
+2026-12-17T09:41:56.046662+00:00 srv01 sshd[4847]: Invalid user admin from 192.168.64.128 port 51726
+2026-12-17T09:41:56.063640+00:00 srv01 sshd[4846]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:41:56.072240+00:00 srv01 sshd[4848]: Invalid user admin from 192.168.64.128 port 51716
+2026-12-17T09:41:56.074621+00:00 srv01 sshd[4846]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:41:56.114705+00:00 srv01 sshd[4849]: Invalid user admin from 192.168.64.128 port 51734
+2026-12-17T09:41:56.149673+00:00 srv01 sshd[4847]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:41:56.150792+00:00 srv01 sshd[4847]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:41:56.181262+00:00 srv01 sshd[4848]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:41:56.185456+00:00 srv01 sshd[4848]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:41:56.196651+00:00 srv01 sshd[4849]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:41:56.198394+00:00 srv01 sshd[4849]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:41:58.104652+00:00 srv01 sshd[4846]: Failed password for invalid user admin from 192.168.64.128 port 51724 ssh2
+2026-12-17T09:41:58.193290+00:00 srv01 sshd[4847]: Failed password for invalid user admin from 192.168.64.128 port 51726 ssh2
+2026-12-17T09:41:58.225754+00:00 srv01 sshd[4848]: Failed password for invalid user admin from 192.168.64.128 port 51716 ssh2
+2026-12-17T09:41:58.229851+00:00 srv01 sshd[4846]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:41:58.240908+00:00 srv01 sshd[4849]: Failed password for invalid user admin from 192.168.64.128 port 51734 ssh2
+2026-12-17T09:41:58.319481+00:00 srv01 sshd[4847]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:41:58.343664+00:00 srv01 sshd[4848]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:41:58.375407+00:00 srv01 sshd[4849]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:00.212593+00:00 srv01 sshd[4846]: Failed password for invalid user admin from 192.168.64.128 port 51724 ssh2
+2026-12-17T09:42:00.305439+00:00 srv01 sshd[4847]: Failed password for invalid user admin from 192.168.64.128 port 51726 ssh2
+2026-12-17T09:42:00.325504+00:00 srv01 sshd[4848]: Failed password for invalid user admin from 192.168.64.128 port 51716 ssh2
+2026-12-17T09:42:00.359465+00:00 srv01 sshd[4849]: Failed password for invalid user admin from 192.168.64.128 port 51734 ssh2
+2026-12-17T09:42:00.438186+00:00 srv01 sshd[4846]: Received disconnect from 192.168.64.128 port 51724:11: Bye Bye [preauth]
+2026-12-17T09:42:00.443825+00:00 srv01 sshd[4846]: Disconnected from invalid user admin 192.168.64.128 port 51724 [preauth]
+2026-12-17T09:42:00.445722+00:00 srv01 sshd[4846]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:00.533529+00:00 srv01 sshd[4847]: Received disconnect from 192.168.64.128 port 51726:11: Bye Bye [preauth]
+2026-12-17T09:42:00.538176+00:00 srv01 sshd[4847]: Disconnected from invalid user admin 192.168.64.128 port 51726 [preauth]
+2026-12-17T09:42:00.538719+00:00 srv01 sshd[4847]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:00.569510+00:00 srv01 sshd[4848]: Received disconnect from 192.168.64.128 port 51716:11: Bye Bye [preauth]
+2026-12-17T09:42:00.576496+00:00 srv01 sshd[4848]: Disconnected from invalid user admin 192.168.64.128 port 51716 [preauth]
+2026-12-17T09:42:00.586437+00:00 srv01 sshd[4848]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:00.597545+00:00 srv01 sshd[4849]: Received disconnect from 192.168.64.128 port 51734:11: Bye Bye [preauth]
+2026-12-17T09:42:00.598607+00:00 srv01 sshd[4849]: Disconnected from invalid user admin 192.168.64.128 port 51734 [preauth]
+2026-12-17T09:42:00.606502+00:00 srv01 sshd[4849]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:00.714430+00:00 srv01 sshd[4854]: Invalid user ubuntu from 192.168.64.128 port 51738
+2026-12-17T09:42:00.828617+00:00 srv01 sshd[4854]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:00.829334+00:00 srv01 sshd[4854]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:00.926698+00:00 srv01 sshd[4856]: Invalid user ubuntu from 192.168.64.128 port 51748
+2026-12-17T09:42:00.976752+00:00 srv01 sshd[4858]: Invalid user ubuntu from 192.168.64.128 port 51768
+2026-12-17T09:42:00.977732+00:00 srv01 sshd[4856]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:00.982800+00:00 srv01 sshd[4856]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:01.008187+00:00 srv01 sshd[4858]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:01.011344+00:00 srv01 sshd[4858]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:01.022545+00:00 srv01 sshd[4857]: Invalid user ubuntu from 192.168.64.128 port 51754
+2026-12-17T09:42:01.048561+00:00 srv01 sshd[4857]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:01.050692+00:00 srv01 sshd[4857]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:02.757245+00:00 srv01 sshd[4854]: Failed password for invalid user ubuntu from 192.168.64.128 port 51738 ssh2
+2026-12-17T09:42:02.896809+00:00 srv01 sshd[4856]: Failed password for invalid user ubuntu from 192.168.64.128 port 51748 ssh2
+2026-12-17T09:42:02.926402+00:00 srv01 sshd[4854]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:02.933212+00:00 srv01 sshd[4858]: Failed password for invalid user ubuntu from 192.168.64.128 port 51768 ssh2
+2026-12-17T09:42:03.118764+00:00 srv01 sshd[4856]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:03.165660+00:00 srv01 sshd[4858]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:03.445246+00:00 srv01 sshd[4857]: Failed password for invalid user ubuntu from 192.168.64.128 port 51754 ssh2
+2026-12-17T09:42:05.375166+00:00 srv01 sshd[4857]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:05.450224+00:00 srv01 sshd[4856]: Failed password for invalid user ubuntu from 192.168.64.128 port 51748 ssh2
+2026-12-17T09:42:05.458924+00:00 srv01 sshd[4854]: Failed password for invalid user ubuntu from 192.168.64.128 port 51738 ssh2
+2026-12-17T09:42:05.499067+00:00 srv01 sshd[4858]: Failed password for invalid user ubuntu from 192.168.64.128 port 51768 ssh2
+2026-12-17T09:42:06.982711+00:00 srv01 sshd[4857]: Failed password for invalid user ubuntu from 192.168.64.128 port 51754 ssh2
+2026-12-17T09:42:07.253632+00:00 srv01 sshd[4854]: Received disconnect from 192.168.64.128 port 51738:11: Bye Bye [preauth]
+2026-12-17T09:42:07.254681+00:00 srv01 sshd[4854]: Disconnected from invalid user ubuntu 192.168.64.128 port 51738 [preauth]
+2026-12-17T09:42:07.259673+00:00 srv01 sshd[4854]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:07.423607+00:00 srv01 sshd[4862]: Invalid user user from 192.168.64.128 port 53180
+2026-12-17T09:42:07.446896+00:00 srv01 sshd[4856]: Received disconnect from 192.168.64.128 port 51748:11: Bye Bye [preauth]
+2026-12-17T09:42:07.452434+00:00 srv01 sshd[4856]: Disconnected from invalid user ubuntu 192.168.64.128 port 51748 [preauth]
+2026-12-17T09:42:07.455730+00:00 srv01 sshd[4856]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:07.485511+00:00 srv01 sshd[4862]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:07.488474+00:00 srv01 sshd[4862]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:07.510902+00:00 srv01 sshd[4858]: Received disconnect from 192.168.64.128 port 51768:11: Bye Bye [preauth]
+2026-12-17T09:42:07.519473+00:00 srv01 sshd[4858]: Disconnected from invalid user ubuntu 192.168.64.128 port 51768 [preauth]
+2026-12-17T09:42:07.520231+00:00 srv01 sshd[4858]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:07.537354+00:00 srv01 sshd[4857]: Received disconnect from 192.168.64.128 port 51754:11: Bye Bye [preauth]
+2026-12-17T09:42:07.537901+00:00 srv01 sshd[4857]: Disconnected from invalid user ubuntu 192.168.64.128 port 51754 [preauth]
+2026-12-17T09:42:07.557609+00:00 srv01 sshd[4857]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:07.725787+00:00 srv01 sshd[4864]: Invalid user user from 192.168.64.128 port 53194
+2026-12-17T09:42:07.758558+00:00 srv01 sshd[4864]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:07.761501+00:00 srv01 sshd[4864]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:07.778599+00:00 srv01 sshd[4865]: Invalid user user from 192.168.64.128 port 53196
+2026-12-17T09:42:07.805864+00:00 srv01 sshd[4865]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:07.806956+00:00 srv01 sshd[4865]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:07.840214+00:00 srv01 sshd[4866]: Invalid user user from 192.168.64.128 port 53200
+2026-12-17T09:42:07.865117+00:00 srv01 sshd[4866]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:07.868390+00:00 srv01 sshd[4866]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:09.371800+00:00 srv01 sshd[4862]: Failed password for invalid user user from 192.168.64.128 port 53180 ssh2
+2026-12-17T09:42:09.640287+00:00 srv01 sshd[4864]: Failed password for invalid user user from 192.168.64.128 port 53194 ssh2
+2026-12-17T09:42:09.688216+00:00 srv01 sshd[4865]: Failed password for invalid user user from 192.168.64.128 port 53196 ssh2
+2026-12-17T09:42:09.747749+00:00 srv01 sshd[4866]: Failed password for invalid user user from 192.168.64.128 port 53200 ssh2
+2026-12-17T09:42:10.053893+00:00 srv01 sshd[4862]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:10.351594+00:00 srv01 sshd[4864]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:10.408574+00:00 srv01 sshd[4865]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:10.475640+00:00 srv01 sshd[4866]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:12.021203+00:00 srv01 sshd[4862]: Failed password for invalid user user from 192.168.64.128 port 53180 ssh2
+2026-12-17T09:42:12.311880+00:00 srv01 sshd[4864]: Failed password for invalid user user from 192.168.64.128 port 53194 ssh2
+2026-12-17T09:42:12.369373+00:00 srv01 sshd[4865]: Failed password for invalid user user from 192.168.64.128 port 53196 ssh2
+2026-12-17T09:42:12.443833+00:00 srv01 sshd[4866]: Failed password for invalid user user from 192.168.64.128 port 53200 ssh2
+2026-12-17T09:42:12.665338+00:00 srv01 sshd[4862]: Received disconnect from 192.168.64.128 port 53180:11: Bye Bye [preauth]
+2026-12-17T09:42:12.666113+00:00 srv01 sshd[4862]: Disconnected from invalid user user 192.168.64.128 port 53180 [preauth]
+2026-12-17T09:42:12.674418+00:00 srv01 sshd[4862]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:12.818099+00:00 srv01 sshd[4870]: Invalid user oracle from 192.168.64.128 port 37310
+2026-12-17T09:42:12.852431+00:00 srv01 sshd[4870]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:12.855460+00:00 srv01 sshd[4870]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:12.956918+00:00 srv01 sshd[4864]: Received disconnect from 192.168.64.128 port 53194:11: Bye Bye [preauth]
+2026-12-17T09:42:12.958805+00:00 srv01 sshd[4864]: Disconnected from invalid user user 192.168.64.128 port 53194 [preauth]
+2026-12-17T09:42:12.978864+00:00 srv01 sshd[4864]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:13.019607+00:00 srv01 sshd[4865]: Received disconnect from 192.168.64.128 port 53196:11: Bye Bye [preauth]
+2026-12-17T09:42:13.024587+00:00 srv01 sshd[4865]: Disconnected from invalid user user 192.168.64.128 port 53196 [preauth]
+2026-12-17T09:42:13.033565+00:00 srv01 sshd[4865]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:13.082895+00:00 srv01 sshd[4866]: Received disconnect from 192.168.64.128 port 53200:11: Bye Bye [preauth]
+2026-12-17T09:42:13.086324+00:00 srv01 sshd[4866]: Disconnected from invalid user user 192.168.64.128 port 53200 [preauth]
+2026-12-17T09:42:13.112136+00:00 srv01 sshd[4866]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:13.241527+00:00 srv01 sshd[4872]: Invalid user oracle from 192.168.64.128 port 37316
+2026-12-17T09:42:13.277847+00:00 srv01 sshd[4873]: Invalid user oracle from 192.168.64.128 port 37322
+2026-12-17T09:42:13.328814+00:00 srv01 sshd[4873]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:13.333165+00:00 srv01 sshd[4873]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:13.340476+00:00 srv01 sshd[4872]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:13.341267+00:00 srv01 sshd[4872]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:13.396870+00:00 srv01 sshd[4874]: Invalid user oracle from 192.168.64.128 port 37332
+2026-12-17T09:42:13.426076+00:00 srv01 sshd[4874]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:13.428496+00:00 srv01 sshd[4874]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:14.756062+00:00 srv01 sshd[4870]: Failed password for invalid user oracle from 192.168.64.128 port 37310 ssh2
+2026-12-17T09:42:15.711935+00:00 srv01 sshd[4873]: Failed password for invalid user oracle from 192.168.64.128 port 37322 ssh2
+2026-12-17T09:42:15.717534+00:00 srv01 sshd[4872]: Failed password for invalid user oracle from 192.168.64.128 port 37316 ssh2
+2026-12-17T09:42:15.801532+00:00 srv01 sshd[4874]: Failed password for invalid user oracle from 192.168.64.128 port 37332 ssh2
+2026-12-17T09:42:16.242162+00:00 srv01 sshd[4870]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:16.666533+00:00 srv01 sshd[4872]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:16.690736+00:00 srv01 sshd[4873]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:16.835409+00:00 srv01 sshd[4874]: pam_unix(sshd:auth): check pass; user unknown
+2026-12-17T09:42:17.691791+00:00 srv01 sshd[4870]: Failed password for invalid user oracle from 192.168.64.128 port 37310 ssh2
+2026-12-17T09:42:17.929402+00:00 srv01 sshd[4870]: Received disconnect from 192.168.64.128 port 37310:11: Bye Bye [preauth]
+2026-12-17T09:42:17.932390+00:00 srv01 sshd[4870]: Disconnected from invalid user oracle 192.168.64.128 port 37310 [preauth]
+2026-12-17T09:42:17.932846+00:00 srv01 sshd[4870]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:18.121221+00:00 srv01 sshd[4872]: Failed password for invalid user oracle from 192.168.64.128 port 37316 ssh2
+2026-12-17T09:42:18.143440+00:00 srv01 sshd[4873]: Failed password for invalid user oracle from 192.168.64.128 port 37322 ssh2
+2026-12-17T09:42:18.282627+00:00 srv01 sshd[4874]: Failed password for invalid user oracle from 192.168.64.128 port 37332 ssh2
+2026-12-17T09:42:18.366338+00:00 srv01 sshd[4872]: Received disconnect from 192.168.64.128 port 37316:11: Bye Bye [preauth]
+2026-12-17T09:42:18.367316+00:00 srv01 sshd[4872]: Disconnected from invalid user oracle 192.168.64.128 port 37316 [preauth]
+2026-12-17T09:42:18.367807+00:00 srv01 sshd[4872]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:18.398662+00:00 srv01 sshd[4873]: Received disconnect from 192.168.64.128 port 37322:11: Bye Bye [preauth]
+2026-12-17T09:42:18.400133+00:00 srv01 sshd[4873]: Disconnected from invalid user oracle 192.168.64.128 port 37322 [preauth]
+2026-12-17T09:42:18.401615+00:00 srv01 sshd[4873]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:18.538094+00:00 srv01 sshd[4874]: Received disconnect from 192.168.64.128 port 37332:11: Bye Bye [preauth]
+2026-12-17T09:42:18.538830+00:00 srv01 sshd[4874]: Disconnected from invalid user oracle 192.168.64.128 port 37332 [preauth]
+2026-12-17T09:42:18.542700+00:00 srv01 sshd[4874]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128 
+2026-12-17T09:42:18.761370+00:00 srv01 sshd[4878]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:42:19.745444+00:00 srv01 sshd[4880]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:42:19.834846+00:00 srv01 sshd[4881]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:42:19.891650+00:00 srv01 sshd[4883]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:42:20.835923+00:00 srv01 sshd[4878]: Failed password for victime from 192.168.64.128 port 37336 ssh2
+2026-12-17T09:42:21.803655+00:00 srv01 sshd[4880]: Failed password for victime from 192.168.64.128 port 37350 ssh2
+2026-12-17T09:42:21.896086+00:00 srv01 sshd[4881]: Failed password for victime from 192.168.64.128 port 37360 ssh2
+2026-12-17T09:42:21.946381+00:00 srv01 sshd[4883]: Failed password for victime from 192.168.64.128 port 37364 ssh2
+2026-12-17T09:42:25.527754+00:00 srv01 sshd[4881]: Accepted password for victime from 192.168.64.128 port 37360 ssh2
+2026-12-17T09:42:25.560321+00:00 srv01 sshd[4881]: pam_unix(sshd:session): session opened for user victime(uid=1001) by victime(uid=0)
+2026-12-17T09:42:25.674335+00:00 srv01 sshd[4878]: Failed password for victime from 192.168.64.128 port 37336 ssh2
+2026-12-17T09:42:25.705928+00:00 srv01 systemd-logind[828]: New session 133 of user victime.
+2026-12-17T09:42:26.057650+00:00 srv01 (systemd): pam_unix(systemd-user:session): session opened for user victime(uid=1001) by victime(uid=0)
+2026-12-17T09:42:26.140578+00:00 srv01 sshd[4880]: Failed password for victime from 192.168.64.128 port 37350 ssh2
+2026-12-17T09:42:26.277777+00:00 srv01 sshd[4883]: Failed password for victime from 192.168.64.128 port 37364 ssh2
+2026-12-17T09:42:27.102633+00:00 srv01 sshd[4878]: Connection closed by authenticating user victime 192.168.64.128 port 37336 [preauth]
+2026-12-17T09:42:27.103678+00:00 srv01 sshd[4878]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:42:27.624829+00:00 srv01 sshd[4880]: Connection closed by authenticating user victime 192.168.64.128 port 37350 [preauth]
+2026-12-17T09:42:27.625605+00:00 srv01 sshd[4880]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:42:27.876758+00:00 srv01 sshd[4883]: Connection closed by authenticating user victime 192.168.64.128 port 37364 [preauth]
+2026-12-17T09:42:27.878386+00:00 srv01 sshd[4883]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.128  user=victime
+2026-12-17T09:42:29.907544+00:00 srv01 sshd[4881]: pam_unix(sshd:session): session closed for user victime
+2026-12-17T09:42:29.972553+00:00 srv01 systemd-logind[828]: Session 133 logged out. Waiting for processes to exit.
+2026-12-17T09:42:29.974124+00:00 srv01 systemd-logind[828]: Removed session 133.
+2026-12-17T09:42:40.452673+00:00 srv01 (sd-pam): pam_unix(systemd-user:session): session closed for user victime
+2026-12-17T09:43:43.831497+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/bin/grep 'Failed password' /var/log/auth.log
+2026-12-17T09:43:43.911749+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-17T09:43:43.925871+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-17T09:44:59.912532+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/bin/grep Accepted /var/log/auth.log
+2026-12-17T09:44:59.932441+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
+2026-12-17T09:44:59.942329+00:00 srv01 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-17T09:45:01.972915+00:00 srv01 CRON[4972]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-17T09:45:02.026931+00:00 srv01 CRON[4972]: pam_unix(cron:session): session closed for user root
+2026-12-17T09:46:38.324385+00:00 srv01 sudo:   espoir : TTY=tty1 ; PWD=/home/espoir ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /home/espoir/projet_informatique/auth_test.log
+2026-12-17T09:46:38.409819+00:00 srv01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by espoir(uid=1000)
